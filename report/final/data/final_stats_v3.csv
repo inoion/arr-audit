@@ -1,0 +1,127 @@
+metric,value
+generated_at,2026-12-10T06:41:29+00:00
+denominator.companies_crawled_ok,939
+denominator.companies_in_final_list,961
+denominator.status_counts.ok,939
+denominator.status_counts.excluded,11
+denominator.status_counts.dead,11
+denominator.how_built,"Four public lists (YC AI-tagged, Bessemer AI 100, Forbes AI 50, a16z Top 100 gen AI apps), merged by domain, product domains merged into the parent company, unresolvable domains dropped (961). Denominator = companies whose homepage was fetched with readable text. Not in it: 11 dead or parked, 11 excluded (JS-only or blocked after basic, render_js, bypass and render_js+wait)."
+denominator.excluded_domains,autoresearch.inc; finaldose.ai; fleetline.ai; innate.bot; pickle.com; piggyrobotics.com; prometheus.co; revion.inc; spellbrush.com; statusai.com; z.ai
+denominator.excluded_retry_recovered,dedaluslabs.ai; flappingairplanes.com; shepherd.study
+denominator.yc_crawled_ok,787
+denominator.yc_pct_of_sample,83.8
+headline_figure_companies.definition,companies with at least one accepted own-revenue claim that states an amount in a currency (claim_type = figure)
+headline_figure_companies.count,28
+headline_figure_companies.pct_of_denominator,3.0
+headline_figure_companies.with_usd_figure,27
+headline_figure_companies.figure_only_in_non_usd_currency,Zeit AI
+headline_figure_companies.non_usd_note,KRW and EUR figures are counted as figures but not converted to dollars.
+headline_figure_companies.companies_with_non_usd_figure,MarqVision; Zeit AI
+headline_figure_companies.names,AiSDR; Applied Compute; Aside; Clay; Cognition; Cribl; ElevenLabs; EliseAI; Exa; Gamma; Glean; Grafana; HeyGen; Higgsfield; Langdock; Legora; Lovable; Manus; MarqVision; Ooak Data; Otter.ai; Replit; Retell AI; Sierra; Skild; Temporal; Zeit AI; throxy
+secondary_any_own_revenue_statement.definition,"companies with any accepted own-revenue statement, including growth-only lines and metric headings without a currency amount"
+secondary_any_own_revenue_statement.count,34
+secondary_any_own_revenue_statement.pct_of_denominator,3.6
+secondary_any_own_revenue_statement.not_in_headline,Ambient.ai; Arva AI; Blee; Gigs; Jasper; Serval
+disclosure_of_figure_companies.base_companies,28
+disclosure_of_figure_companies.explain_own_calculation.count,1
+disclosure_of_figure_companies.explain_own_calculation.pct_of_base,3.6
+disclosure_of_figure_companies.include_any_definition_line.count,2
+disclosure_of_figure_companies.include_any_definition_line.pct_of_base,7.1
+disclosure_of_figure_companies.period_any.count,24
+disclosure_of_figure_companies.period_any.pct_of_base,85.7
+disclosure_of_figure_companies.period_any.note,reviewer judgment over all accepted claims; can rest on a page date or relative window
+disclosure_of_figure_companies.outside_source.count,0
+disclosure_of_figure_companies.outside_source.pct_of_base,0.0
+disclosure_of_figure_companies.none_of_definition_period_source.count,4
+disclosure_of_figure_companies.none_of_definition_period_source.pct_of_base,14.3
+disclosure_of_figure_companies._names.explain_own_calculation,Higgsfield
+disclosure_of_figure_companies._names.include_any_definition_line,Higgsfield; MarqVision
+disclosure_of_figure_companies._names.none_of_definition_period_source,Gamma; Legora; Skild; throxy
+disclosure_of_figure_companies._names.period_strict,Aside; Clay; Cognition; ElevenLabs; EliseAI; Glean; Grafana; HeyGen; Higgsfield; Otter.ai; Replit; Retell AI
+disclosure_of_figure_companies._names.period_only_by_phase5_rule,AiSDR; Applied Compute; Cribl; Exa; Langdock; Lovable; Manus; MarqVision; Ooak Data; Sierra; Temporal
+disclosure_of_figure_companies._names.period_strict_not_phase5_rule,
+disclosure_of_figure_companies.period_calendar_phase5_rule.count,23
+disclosure_of_figure_companies.period_calendar_phase5_rule.pct_of_base,82.1
+disclosure_of_figure_companies.period_calendar_phase5_rule.rule,"reviewer said a period is given AND the reviewer's period evidence names a month, any 20xx year, a quarter, 'fiscal' or 'as of'; that evidence could be a page date, listing date or byline"
+disclosure_of_figure_companies.period_calendar_date_or_as_of.count,12
+disclosure_of_figure_companies.period_calendar_date_or_as_of.pct_of_base,42.9
+disclosure_of_figure_companies.period_calendar_date_or_as_of.rule,"strict: a calendar date, month, year tied to the figure, quarter/fiscal year or 'as of' inside a figure claim's own sentence or its HTML paragraph; page metadata, listing dates, bylines and headers do not count"
+metric_split_of_figure_companies (a company can use several).ARR,21
+metric_split_of_figure_companies (a company can use several).Run rate,7
+metric_split_of_figure_companies (a company can use several).Annualized revenue,5
+metric_split_of_figure_companies (a company can use several).Plain revenue,0
+metric_run_rate_or_annualized,10
+upper_bound_including_unsure.figure_companies,28
+upper_bound_including_unsure.pct,3.0
+upper_bound_including_unsure.any_statement_companies,35
+upper_bound_including_unsure.unsure_claims,2
+upper_bound_including_unsure.added_by_unsure,Canva
+spot_check.rows,20
+spot_check.agree,18
+spot_check.disagree,2
+spot_check.result,18 of 20 agree
+spot_check.disagreements,Higgsfield: growth multiple only - no revenue figure - tag as growth_only; Serval: growth only - no revenue figure - tag as growth_only
+spot_check.pattern,growth statement with no revenue amount (growth_only)
+spot_check.accepted_claims_rechecked,103
+spot_check.verdicts_changed_growth_only,10
+spot_check.growth_only_claims,"Canva: While still in early stages, we’ve seen more than 300% increase in expected annu; Higgsfield: Our annualized revenue run rate has grown about 20× since September 2025.; Serval: We’re seeing an inflection in the market, with our annual recurring revenue doub; Serval: Annual recurring revenue has doubled every quarter since our Series B in 2025.; Jasper: Earlier this month, Jasper announced an expansion of its forward-deployed model ; Jasper: During that same period, we've nearly doubled our enterprise annual recurring re; Ambient.ai: Ambient.ai Doubles New Annual Recurring Revenue as Agentic Physical Security Rea; Ambient.ai: Following the launch of Ambient Pulsar, the first edge-optimized reasoning visio; Gigs: Dennis Bauer, co-founder and President at Gigs: “Since our launch in 2020, Gigs ; Blee: Blee now works with some of the largest companies in the world across financial "
+spot_check.other_non_figure_retagged,3
+spot_check.companies_leaving_headline,Ambient.ai; Blee; Gigs; Jasper; Serval
+unclear_claims_pass.reviewed,89
+unclear_claims_pass.accepted,26
+unclear_claims_pass.rejected,63
+unclear_claims_pass.unsure,0
+unclear_claims_pass.new_companies,AiSDR; Arva AI; Gamma; Langdock
+unclear_claims_pass.new_companies_in_headline,AiSDR; Gamma; Langdock
+claims.raw_claim_rows,463
+claims.unique_claims,358
+claims.reviewed_unique,219
+claims.accepted_unique,127
+claims.accepted_after_merging_duplicates,64
+claims.accepted_by_claim_type.figure,109
+claims.accepted_by_claim_type.growth_only,10
+claims.accepted_by_claim_type.ratio_or_definition,5
+claims.accepted_by_claim_type.milestone_heading,3
+claims.accepted_groups_by_claim_type.figure,51
+claims.accepted_groups_by_claim_type.growth_only,8
+claims.accepted_groups_by_claim_type.ratio_or_definition,5
+claims.dating_of_accepted_unique.page date,93
+claims.dating_of_accepted_unique.Wayback first-seen,30
+claims.dating_of_accepted_unique.undated,4
+claims.dating_note,"Page dates can be update dates, not first publication. Wayback first-seen is the earliest archived copy holding the text (<= 8 snapshots per page). No trend claim is supported by these dates."
+claims.rejection_reasons_unclear_pass.example or hypothetical,20
+claims.rejection_reasons_unclear_pass.customers' revenue,17
+claims.rejection_reasons_unclear_pass.another company,12
+"claims.rejection_reasons_unclear_pass.generic text, product name or rule",8
+claims.rejection_reasons_unclear_pass.future target,3
+claims.rejection_reasons_unclear_pass.market size or law threshold,2
+claims.rejection_reasons_unclear_pass.founder's past company,1
+by_source_list.YC.crawled_ok,787
+by_source_list.YC.figure_companies,10
+by_source_list.YC.pct,1.3
+by_source_list.Bessemer AI100.crawled_ok,99
+by_source_list.Bessemer AI100.figure_companies,17
+by_source_list.Bessemer AI100.pct,17.2
+by_source_list.Forbes AI 50.crawled_ok,45
+by_source_list.Forbes AI 50.figure_companies,12
+by_source_list.Forbes AI 50.pct,26.7
+by_source_list.a16z Top 100.crawled_ok,71
+by_source_list.a16z Top 100.figure_companies,9
+by_source_list.a16z Top 100.pct,12.7
+crawl.page_records,8640
+crawl.pages_fetched_ok,8601
+crawl.posts_fetched_ok,5961
+crawl.ok_pages_by_option.basic,8454
+crawl.ok_pages_by_option.bypass,69
+crawl.ok_pages_by_option.render_js,78
+crawl.render_js_with_wait,11
+crawl.paid_attempts,291
+crawl.paid_cap,1200
+crawl.wayback_pages_checked,23
+crawl.wayback_requests_cached,138
+phase6.gamma.decision,counted as a figure (USD 100M ARR)
+phase6.gamma.evidence,"separate <svg data-icon='dollar-sign' aria-hidden='true'> icon inside the 'Annual recurring revenue / 100M' card on gamma.app/about; no text '$', no CSS pseudo-element, no image alt"
+phase6.period_rules.phase5,23
+phase6.period_rules.strict,12
+phase6.source_detection,"rule-based (word list in the extractor, then the reviewer's judgment); none found"
+phase6.yc_share_of_sample_pct,83.8

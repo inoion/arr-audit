@@ -1,0 +1,163 @@
+metric,value
+generated_at,2026-12-09T11:46:33+00:00
+notes,"Denominator = companies whose homepage was fetched with readable text (crawled OK). Dead/parked and 'excluded: JS-only or blocked' sites are not in it.; Verified = Claude's review said is_own_company_revenue=yes after reading the sentence and its context (LLM review; a 20-row human spot check is pending). Upper bound also counts 'unsure'.; Company counts are over unique claims (same sentence on several pages counted once).; gives_period counts relative windows too ('since our Series B', 'this week'); the stricter 'calendar date or as of' needs a month, year, quarter, fiscal year or 'as of' tied to the figure.; Definition: Higgsfield states its own method (last 4 weeks x 13); MarqVision's is a generic textbook line ('ARR converts the revenue of a subscription service to an annual figure')."
+companies_in_final_list,961
+status_counts.ok,939
+status_counts.excluded,11
+status_counts.dead,11
+dead_or_parked,11
+excluded_js_only_or_blocked.count,11
+excluded_js_only_or_blocked.domains,autoresearch.inc; finaldose.ai; fleetline.ai; innate.bot; pickle.com; piggyrobotics.com; prometheus.co; revion.inc; spellbrush.com; statusai.com; z.ai
+excluded_js_only_or_blocked.retried_with.render_js,true
+excluded_js_only_or_blocked.retried_with.wait,5000
+excluded_js_only_or_blocked.retried,14
+excluded_js_only_or_blocked.recovered,dedaluslabs.ai; flappingairplanes.com; shepherd.study
+verified.denominator_companies_crawled_ok,939
+verified.companies_with_verified_own_revenue_claim.count,30
+verified.companies_with_verified_own_revenue_claim.pct,3.2
+verified.of_which_with_a_dollar_revenue_figure.count,24
+verified.of_which_with_a_dollar_revenue_figure.pct_of_denominator,2.6
+verified.of_which_give_definition.count,2
+verified.of_which_give_definition.pct_of_claimers,6.7
+verified.of_which_give_period.count,26
+verified.of_which_give_period.pct_of_claimers,86.7
+verified.of_which_give_period_as_calendar_date_or_as_of.count,24
+verified.of_which_give_period_as_calendar_date_or_as_of.pct_of_claimers,80.0
+verified.of_which_give_source.count,0
+verified.of_which_give_source.pct_of_claimers,0.0
+verified.of_which_give_none_of_the_three.count,4
+verified.of_which_give_none_of_the_three.pct_of_claimers,13.3
+verified.companies_by_metric_used (a company can use several).ARR,23
+verified.companies_by_metric_used (a company can use several).Run rate,7
+verified.companies_by_metric_used (a company can use several).Annualized revenue,5
+verified.companies_by_metric_used (a company can use several).Revenue,0
+verified.companies_using_only_ARR,20
+verified.companies_using_run_rate_or_annualized,10
+upper_bound_including_unsure.denominator_companies_crawled_ok,939
+upper_bound_including_unsure.companies_with_verified_own_revenue_claim.count,31
+upper_bound_including_unsure.companies_with_verified_own_revenue_claim.pct,3.3
+upper_bound_including_unsure.of_which_with_a_dollar_revenue_figure.count,24
+upper_bound_including_unsure.of_which_with_a_dollar_revenue_figure.pct_of_denominator,2.6
+upper_bound_including_unsure.of_which_give_definition.count,2
+upper_bound_including_unsure.of_which_give_definition.pct_of_claimers,6.5
+upper_bound_including_unsure.of_which_give_period.count,27
+upper_bound_including_unsure.of_which_give_period.pct_of_claimers,87.1
+upper_bound_including_unsure.of_which_give_period_as_calendar_date_or_as_of.count,25
+upper_bound_including_unsure.of_which_give_period_as_calendar_date_or_as_of.pct_of_claimers,80.6
+upper_bound_including_unsure.of_which_give_source.count,0
+upper_bound_including_unsure.of_which_give_source.pct_of_claimers,0.0
+upper_bound_including_unsure.of_which_give_none_of_the_three.count,4
+upper_bound_including_unsure.of_which_give_none_of_the_three.pct_of_claimers,12.9
+upper_bound_including_unsure.companies_by_metric_used (a company can use several).ARR,24
+upper_bound_including_unsure.companies_by_metric_used (a company can use several).Run rate,7
+upper_bound_including_unsure.companies_by_metric_used (a company can use several).Annualized revenue,5
+upper_bound_including_unsure.companies_by_metric_used (a company can use several).Revenue,0
+upper_bound_including_unsure.companies_using_only_ARR,21
+upper_bound_including_unsure.companies_using_run_rate_or_annualized,10
+claims.raw_claim_rows,463
+claims.unique_claims,358
+claims.unique_self_or_quoted_press_reviewed,130
+claims.review.yes,101
+claims.review.no,27
+claims.review.unsure,2
+claims.rejection_reasons.example figure,7
+claims.rejection_reasons.quoted press,6
+claims.rejection_reasons.customer revenue,4
+claims.rejection_reasons.future target,4
+claims.rejection_reasons.future target / product line,2
+claims.rejection_reasons.founders' past job,2
+"claims.rejection_reasons.question/heading, no statement",1
+claims.rejection_reasons.market size / not company revenue,1
+claims.accepted_claims,101
+claims.accepted_by_metric.ARR,61
+claims.accepted_by_metric.Run rate,30
+claims.accepted_by_metric.Annualized revenue,10
+claims.accepted_with_definition,9
+claims.accepted_with_period,68
+claims.accepted_with_calendar_period,58
+claims.accepted_with_source,0
+claims.accepted_with_dollar_figure,84
+claims.dating.page_date,77
+claims.dating.wayback_first_seen,21
+claims.dating.undated,3
+claims.dating.undated_note,"undated rows are mostly listing/home/about pages (page date is only read on posts); Wayback was tried on every undated page (17 pages, under the 40-page cap)"
+by_source_list.YC.crawled_ok,787
+by_source_list.YC.verified_companies.count,12
+by_source_list.YC.verified_companies.pct,1.5
+by_source_list.YC.give_definition,1
+by_source_list.YC.give_period,9
+by_source_list.YC.give_source,0
+by_source_list.Bessemer AI100.crawled_ok,99
+by_source_list.Bessemer AI100.verified_companies.count,17
+by_source_list.Bessemer AI100.verified_companies.pct,17.2
+by_source_list.Bessemer AI100.give_definition,1
+by_source_list.Bessemer AI100.give_period,15
+by_source_list.Bessemer AI100.give_source,0
+by_source_list.Forbes AI 50.crawled_ok,45
+by_source_list.Forbes AI 50.verified_companies.count,11
+by_source_list.Forbes AI 50.verified_companies.pct,24.4
+by_source_list.Forbes AI 50.give_definition,0
+by_source_list.Forbes AI 50.give_period,9
+by_source_list.Forbes AI 50.give_source,0
+by_source_list.a16z Top 100.crawled_ok,71
+by_source_list.a16z Top 100.verified_companies.count,9
+by_source_list.a16z Top 100.verified_companies.pct,12.7
+by_source_list.a16z Top 100.give_definition,1
+by_source_list.a16z Top 100.give_period,9
+by_source_list.a16z Top 100.give_source,0
+yc_by_batch_year.2009.crawled_ok,1
+yc_by_batch_year.2009.verified_companies,0
+yc_by_batch_year.2009.pct,0.0
+yc_by_batch_year.2011.crawled_ok,1
+yc_by_batch_year.2011.verified_companies,0
+yc_by_batch_year.2011.pct,0.0
+yc_by_batch_year.2012.crawled_ok,2
+yc_by_batch_year.2012.verified_companies,0
+yc_by_batch_year.2012.pct,0.0
+yc_by_batch_year.2013.crawled_ok,1
+yc_by_batch_year.2013.verified_companies,0
+yc_by_batch_year.2013.pct,0.0
+yc_by_batch_year.2014.crawled_ok,3
+yc_by_batch_year.2014.verified_companies,0
+yc_by_batch_year.2014.pct,0.0
+yc_by_batch_year.2015.crawled_ok,7
+yc_by_batch_year.2015.verified_companies,0
+yc_by_batch_year.2015.pct,0.0
+yc_by_batch_year.2016.crawled_ok,12
+yc_by_batch_year.2016.verified_companies,0
+yc_by_batch_year.2016.pct,0.0
+yc_by_batch_year.2017.crawled_ok,19
+yc_by_batch_year.2017.verified_companies,1
+yc_by_batch_year.2017.pct,5.3
+yc_by_batch_year.2018.crawled_ok,30
+yc_by_batch_year.2018.verified_companies,1
+yc_by_batch_year.2018.pct,3.3
+yc_by_batch_year.2019.crawled_ok,23
+yc_by_batch_year.2019.verified_companies,0
+yc_by_batch_year.2019.pct,0.0
+yc_by_batch_year.2020.crawled_ok,39
+yc_by_batch_year.2020.verified_companies,0
+yc_by_batch_year.2020.pct,0.0
+yc_by_batch_year.2021.crawled_ok,85
+yc_by_batch_year.2021.verified_companies,3
+yc_by_batch_year.2021.pct,3.5
+yc_by_batch_year.2022.crawled_ok,114
+yc_by_batch_year.2022.verified_companies,1
+yc_by_batch_year.2022.pct,0.9
+yc_by_batch_year.2023.crawled_ok,95
+yc_by_batch_year.2023.verified_companies,0
+yc_by_batch_year.2023.pct,0.0
+yc_by_batch_year.2024.crawled_ok,165
+yc_by_batch_year.2024.verified_companies,3
+yc_by_batch_year.2024.pct,1.8
+yc_by_batch_year.2025.crawled_ok,131
+yc_by_batch_year.2025.verified_companies,2
+yc_by_batch_year.2025.pct,1.5
+yc_by_batch_year.2026.crawled_ok,57
+yc_by_batch_year.2026.verified_companies,1
+yc_by_batch_year.2026.pct,1.8
+yc_by_batch_year.2027.crawled_ok,1
+yc_by_batch_year.2027.verified_companies,0
+yc_by_batch_year.2027.pct,0.0
+yc_batch_coverage.yc_crawled_ok,787
+yc_batch_coverage.with_batch,786

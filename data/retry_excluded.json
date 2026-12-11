@@ -1,0 +1,86 @@
+{
+ "36": {
+  "domain": "prometheus.co",
+  "status": 200,
+  "recovered": false,
+  "at": "2026-12-09T11:32:45+00:00"
+ },
+ "87": {
+  "domain": "flappingairplanes.com",
+  "status": 200,
+  "recovered": true,
+  "at": "2026-12-09T11:32:55+00:00"
+ },
+ "165": {
+  "domain": "z.ai",
+  "status": 200,
+  "recovered": false,
+  "at": "2026-12-09T11:33:10+00:00"
+ },
+ "224": {
+  "domain": "spellbrush.com",
+  "status": 200,
+  "recovered": false,
+  "at": "2026-12-09T11:33:55+00:00"
+ },
+ "502": {
+  "domain": "statusai.com",
+  "status": 200,
+  "recovered": false,
+  "at": "2026-12-09T11:34:05+00:00"
+ },
+ "864": {
+  "domain": "shepherd.study",
+  "status": 200,
+  "recovered": true,
+  "at": "2026-12-09T11:34:17+00:00"
+ },
+ "974": {
+  "domain": "piggyrobotics.com",
+  "status": 200,
+  "recovered": false,
+  "at": "2026-12-09T11:34:25+00:00"
+ },
+ "1073": {
+  "domain": "innate.bot",
+  "status": 200,
+  "recovered": false,
+  "at": "2026-12-09T11:34:37+00:00"
+ },
+ "1127": {
+  "domain": "pickle.com",
+  "status": 200,
+  "recovered": false,
+  "at": "2026-12-09T11:34:44+00:00"
+ },
+ "1249": {
+  "domain": "dedaluslabs.ai",
+  "status": 200,
+  "recovered": true,
+  "at": "2026-12-09T11:34:55+00:00"
+ },
+ "1323": {
+  "domain": "fleetline.ai",
+  "status": 200,
+  "recovered": false,
+  "at": "2026-12-09T11:35:09+00:00"
+ },
+ "1372": {
+  "domain": "finaldose.ai",
+  "status": 200,
+  "recovered": false,
+  "at": "2026-12-09T11:35:17+00:00"
+ },
+ "1442": {
+  "domain": "revion.inc",
+  "status": 200,
+  "recovered": false,
+  "at": "2026-12-09T11:35:25+00:00"
+ },
+ "1653": {
+  "domain": "autoresearch.inc",
+  "status": 200,
+  "recovered": false,
+  "at": "2026-12-09T11:36:09+00:00"
+ }
+}

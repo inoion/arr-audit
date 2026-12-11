@@ -1,0 +1,12 @@
+{
+  "pilot_started": "2026-12-09T09:42:29+00:00",
+  "pilot_finished": "2026-12-09T09:52:42+00:00",
+  "pilot_runtime_s": 614,
+  "full_started": "2026-12-09T09:52:54+00:00",
+  "full_started_ts": 1796809974.4301994,
+  "full_finished": "2026-12-09T10:57:50+00:00",
+  "full_crawl_runtime_s": 3896,
+  "batch_crashes": 0,
+  "extract_finished": "2026-12-09T11:28:30+00:00",
+  "extract_runtime_s": 157
+}

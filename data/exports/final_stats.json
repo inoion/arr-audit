@@ -1,0 +1,296 @@
+{
+  "generated_at": "2026-12-09T11:46:33+00:00",
+  "notes": [
+    "Denominator = companies whose homepage was fetched with readable text (crawled OK). Dead/parked and 'excluded: JS-only or blocked' sites are not in it.",
+    "Verified = Claude's review said is_own_company_revenue=yes after reading the sentence and its context (LLM review; a 20-row human spot check is pending). Upper bound also counts 'unsure'.",
+    "Company counts are over unique claims (same sentence on several pages counted once).",
+    "gives_period counts relative windows too ('since our Series B', 'this week'); the stricter 'calendar date or as of' needs a month, year, quarter, fiscal year or 'as of' tied to the figure.",
+    "Definition: Higgsfield states its own method (last 4 weeks x 13); MarqVision's is a generic textbook line ('ARR converts the revenue of a subscription service to an annual figure')."
+  ],
+  "companies_in_final_list": 961,
+  "status_counts": {
+    "ok": 939,
+    "excluded": 11,
+    "dead": 11
+  },
+  "dead_or_parked": 11,
+  "excluded_js_only_or_blocked": {
+    "count": 11,
+    "domains": [
+      "autoresearch.inc",
+      "finaldose.ai",
+      "fleetline.ai",
+      "innate.bot",
+      "pickle.com",
+      "piggyrobotics.com",
+      "prometheus.co",
+      "revion.inc",
+      "spellbrush.com",
+      "statusai.com",
+      "z.ai"
+    ],
+    "retried_with": {
+      "render_js": "true",
+      "wait": "5000"
+    },
+    "retried": 14,
+    "recovered": [
+      "dedaluslabs.ai",
+      "flappingairplanes.com",
+      "shepherd.study"
+    ]
+  },
+  "verified": {
+    "denominator_companies_crawled_ok": 939,
+    "companies_with_verified_own_revenue_claim": {
+      "count": 30,
+      "pct": 3.2
+    },
+    "of_which_with_a_dollar_revenue_figure": {
+      "count": 24,
+      "pct_of_denominator": 2.6
+    },
+    "of_which_give_definition": {
+      "count": 2,
+      "pct_of_claimers": 6.7
+    },
+    "of_which_give_period": {
+      "count": 26,
+      "pct_of_claimers": 86.7
+    },
+    "of_which_give_period_as_calendar_date_or_as_of": {
+      "count": 24,
+      "pct_of_claimers": 80.0
+    },
+    "of_which_give_source": {
+      "count": 0,
+      "pct_of_claimers": 0.0
+    },
+    "of_which_give_none_of_the_three": {
+      "count": 4,
+      "pct_of_claimers": 13.3
+    },
+    "companies_by_metric_used (a company can use several)": {
+      "ARR": 23,
+      "Run rate": 7,
+      "Annualized revenue": 5,
+      "Revenue": 0
+    },
+    "companies_using_only_ARR": 20,
+    "companies_using_run_rate_or_annualized": 10
+  },
+  "upper_bound_including_unsure": {
+    "denominator_companies_crawled_ok": 939,
+    "companies_with_verified_own_revenue_claim": {
+      "count": 31,
+      "pct": 3.3
+    },
+    "of_which_with_a_dollar_revenue_figure": {
+      "count": 24,
+      "pct_of_denominator": 2.6
+    },
+    "of_which_give_definition": {
+      "count": 2,
+      "pct_of_claimers": 6.5
+    },
+    "of_which_give_period": {
+      "count": 27,
+      "pct_of_claimers": 87.1
+    },
+    "of_which_give_period_as_calendar_date_or_as_of": {
+      "count": 25,
+      "pct_of_claimers": 80.6
+    },
+    "of_which_give_source": {
+      "count": 0,
+      "pct_of_claimers": 0.0
+    },
+    "of_which_give_none_of_the_three": {
+      "count": 4,
+      "pct_of_claimers": 12.9
+    },
+    "companies_by_metric_used (a company can use several)": {
+      "ARR": 24,
+      "Run rate": 7,
+      "Annualized revenue": 5,
+      "Revenue": 0
+    },
+    "companies_using_only_ARR": 21,
+    "companies_using_run_rate_or_annualized": 10
+  },
+  "claims": {
+    "raw_claim_rows": 463,
+    "unique_claims": 358,
+    "unique_self_or_quoted_press_reviewed": 130,
+    "review": {
+      "yes": 101,
+      "no": 27,
+      "unsure": 2
+    },
+    "rejection_reasons": {
+      "example figure": 7,
+      "quoted press": 6,
+      "customer revenue": 4,
+      "future target": 4,
+      "future target / product line": 2,
+      "founders' past job": 2,
+      "question/heading, no statement": 1,
+      "market size / not company revenue": 1
+    },
+    "accepted_claims": 101,
+    "accepted_by_metric": {
+      "ARR": 61,
+      "Run rate": 30,
+      "Annualized revenue": 10
+    },
+    "accepted_with_definition": 9,
+    "accepted_with_period": 68,
+    "accepted_with_calendar_period": 58,
+    "accepted_with_source": 0,
+    "accepted_with_dollar_figure": 84,
+    "dating": {
+      "page_date": 77,
+      "wayback_first_seen": 21,
+      "undated": 3,
+      "undated_note": "undated rows are mostly listing/home/about pages (page date is only read on posts); Wayback was tried on every undated page (17 pages, under the 40-page cap)"
+    }
+  },
+  "by_source_list": {
+    "YC": {
+      "crawled_ok": 787,
+      "verified_companies": {
+        "count": 12,
+        "pct": 1.5
+      },
+      "give_definition": 1,
+      "give_period": 9,
+      "give_source": 0
+    },
+    "Bessemer AI100": {
+      "crawled_ok": 99,
+      "verified_companies": {
+        "count": 17,
+        "pct": 17.2
+      },
+      "give_definition": 1,
+      "give_period": 15,
+      "give_source": 0
+    },
+    "Forbes AI 50": {
+      "crawled_ok": 45,
+      "verified_companies": {
+        "count": 11,
+        "pct": 24.4
+      },
+      "give_definition": 0,
+      "give_period": 9,
+      "give_source": 0
+    },
+    "a16z Top 100": {
+      "crawled_ok": 71,
+      "verified_companies": {
+        "count": 9,
+        "pct": 12.7
+      },
+      "give_definition": 1,
+      "give_period": 9,
+      "give_source": 0
+    }
+  },
+  "yc_by_batch_year": {
+    "2009": {
+      "crawled_ok": 1,
+      "verified_companies": 0,
+      "pct": 0.0
+    },
+    "2011": {
+      "crawled_ok": 1,
+      "verified_companies": 0,
+      "pct": 0.0
+    },
+    "2012": {
+      "crawled_ok": 2,
+      "verified_companies": 0,
+      "pct": 0.0
+    },
+    "2013": {
+      "crawled_ok": 1,
+      "verified_companies": 0,
+      "pct": 0.0
+    },
+    "2014": {
+      "crawled_ok": 3,
+      "verified_companies": 0,
+      "pct": 0.0
+    },
+    "2015": {
+      "crawled_ok": 7,
+      "verified_companies": 0,
+      "pct": 0.0
+    },
+    "2016": {
+      "crawled_ok": 12,
+      "verified_companies": 0,
+      "pct": 0.0
+    },
+    "2017": {
+      "crawled_ok": 19,
+      "verified_companies": 1,
+      "pct": 5.3
+    },
+    "2018": {
+      "crawled_ok": 30,
+      "verified_companies": 1,
+      "pct": 3.3
+    },
+    "2019": {
+      "crawled_ok": 23,
+      "verified_companies": 0,
+      "pct": 0.0
+    },
+    "2020": {
+      "crawled_ok": 39,
+      "verified_companies": 0,
+      "pct": 0.0
+    },
+    "2021": {
+      "crawled_ok": 85,
+      "verified_companies": 3,
+      "pct": 3.5
+    },
+    "2022": {
+      "crawled_ok": 114,
+      "verified_companies": 1,
+      "pct": 0.9
+    },
+    "2023": {
+      "crawled_ok": 95,
+      "verified_companies": 0,
+      "pct": 0.0
+    },
+    "2024": {
+      "crawled_ok": 165,
+      "verified_companies": 3,
+      "pct": 1.8
+    },
+    "2025": {
+      "crawled_ok": 131,
+      "verified_companies": 2,
+      "pct": 1.5
+    },
+    "2026": {
+      "crawled_ok": 57,
+      "verified_companies": 1,
+      "pct": 1.8
+    },
+    "2027": {
+      "crawled_ok": 1,
+      "verified_companies": 0,
+      "pct": 0.0
+    }
+  },
+  "yc_batch_coverage": {
+    "yc_crawled_ok": 787,
+    "with_batch": 786
+  }
+}

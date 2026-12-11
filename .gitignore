@@ -1,0 +1,27 @@
+# secrets
+.env
+
+# crawled HTML and the working database (copyright and size; rebuilt by the crawl)
+data/raw/
+*.html.gz
+data/arr_audit.db
+data/*.db
+data/wayback_cache.json
+
+# logs (they hold local paths)
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# build output that duplicates tracked files
+report/final/*.zip
+
+# OS
+.DS_Store
+Thumbs.db

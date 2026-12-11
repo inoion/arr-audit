@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-09T11:03:59+00:00",
+  "denominator_note": "Percentages of companies use crawled_ok (homepage fetched, not dead/parked).",
+  "companies_in_final_list": 961,
+  "companies_attempted": 961,
+  "crawled_ok": 936,
+  "homepage_failed_not_dead": 0,
+  "dead_or_parked": 25,
+  "dead_breakdown": {
+    "parked": 1,
+    "unreachable": 24
+  },
+  "companies_with_any_claim": {
+    "count": 113,
+    "pct_of_crawled_ok": 12.1
+  },
+  "companies_with_self_claim": {
+    "count": 41,
+    "pct_of_crawled_ok": 4.4
+  },
+  "claims_total": 441,
+  "claims_unique_company_sentence": 332,
+  "claims_by_subject": {
+    "self": 172,
+    "unclear": 131,
+    "third_party": 104,
+    "customer": 34
+  },
+  "self_claims_unique_sentences": 113,
+  "self_claims_with_definition": {
+    "count": 7,
+    "of": 113,
+    "pct": 6.2
+  },
+  "self_claims_with_period": {
+    "count": 37,
+    "of": 113,
+    "pct": 32.7
+  },
+  "self_claims_with_source": {
+    "count": 2,
+    "of": 113,
+    "pct": 1.8
+  },
+  "self_claims_with_amount": {
+    "count": 96,
+    "of": 113
+  },
+  "companies_with_self_claim_with_amount": 33,
+  "self_claims_with_none_of_the_three": {
+    "count": 68,
+    "of": 113
+  },
+  "pages_total": 8632,
+  "pages_fetched_ok": 8590,
+  "posts_fetched_ok": 5955,
+  "pages_by_option_used": {
+    "basic": 8454,
+    "bypass": 69,
+    "render_js": 67,
+    "failed": 42
+  },
+  "requests_by_option_and_outcome": {
+    "basic/404": 10,
+    "basic/error": 13,
+    "basic/ok": 8357,
+    "basic/thin": 157,
+    "bypass/error": 7,
+    "bypass/ok": 69,
+    "bypass/thin": 25,
+    "render_js/error": 7,
+    "render_js/ok": 67,
+    "render_js/thin": 94
+  },
+  "paid_attempts_total": 269,
+  "paid_fetch_cap": 1200,
+  "credits_estimate": 11074,
+  "credits_note": "basic 1 per 200/404 response; bypass 10 (docs); render_js 10 (assumed, not confirmed)",
+  "runtime": {
+    "pilot_started": "2026-12-09T09:42:29+00:00",
+    "pilot_finished": "2026-12-09T09:52:42+00:00",
+    "pilot_runtime_s": 614,
+    "full_started": "2026-12-09T09:52:54+00:00",
+    "full_finished": "2026-12-09T10:57:50+00:00",
+    "full_crawl_runtime_s": 3896,
+    "extract_finished": "2026-12-09T11:03:36+00:00",
+    "extract_runtime_s": 115
+  }
+}

@@ -1,0 +1,962 @@
+name,domain,aliases,source,status,dead_reason,pages_attempted,pages_fetched,posts_fetched,page_types_found,has_any_claim,has_self_claim,n_claims
+Anthropic,anthropic.com,claude.ai,bessemer_ai100;forbes_ai50;a16z_top100,ok,,12,12,10,homepage;post;press,0,0,0
+Cohere,cohere.com,,bessemer_ai100;forbes_ai50,ok,,19,19,14,about;blog;homepage;post;press;pricing,0,0,0
+Databricks,databricks.com,,bessemer_ai100;forbes_ai50,ok,,7,7,2,about;blog;homepage;post;press;pricing,0,0,0
+EliseAI,eliseai.com,,bessemer_ai100;forbes_ai50,ok,,18,18,14,about;blog;homepage;post;press,1,1,4
+Glean,glean.com,,bessemer_ai100;forbes_ai50,ok,,19,19,15,about;blog;homepage;post;press,1,1,4
+OpenAI,openai.com,chatgpt.com,bessemer_ai100;forbes_ai50;a16z_top100,ok,,13,13,10,about;homepage;post;press,0,0,0
+Stripe,stripe.com,,bessemer_ai100,ok,,20,20,15,about;blog;homepage;post;press;pricing,1,1,4
+Waymo,waymo.com,,bessemer_ai100,ok,,11,11,8,about;blog;homepage;post,0,0,0
+Cognition,cognition.com,,bessemer_ai100;forbes_ai50;a16z_top100,ok,,18,18,15,about;blog;homepage;post,1,1,8
+Anduril,anduril.com,,bessemer_ai100,ok,,13,13,11,homepage;post;press,0,0,0
+Ramp,ramp.com,,bessemer_ai100,ok,,9,9,5,about;blog;homepage;post;pricing,1,0,1
+Fireworks,fireworks.ai,,bessemer_ai100;forbes_ai50,ok,,19,19,14,about;blog;homepage;post;press;pricing,0,0,0
+ElevenLabs,elevenlabs.io,,bessemer_ai100;forbes_ai50;a16z_top100,ok,,19,19,15,about;blog;homepage;post;pricing,1,1,6
+Baseten,baseten.co,,bessemer_ai100;forbes_ai50,ok,,16,16,13,blog;homepage;post;pricing,0,0,0
+Canva,canva.com,,bessemer_ai100;a16z_top100,ok,,14,14,10,about;homepage;post;press;pricing,1,1,1
+Applied Intuition,appliedintuition.com,,bessemer_ai100;forbes_ai50,ok,,5,5,1,about;blog;homepage;post;press,0,0,0
+Isomorphic Labs,isomorphiclabs.com,,bessemer_ai100,ok,,3,3,1,homepage;post;press,0,0,0
+Mercor,mercor.com,,bessemer_ai100;forbes_ai50,ok,,13,13,10,blog;homepage;post;press,0,0,0
+Fal,fal.ai,,bessemer_ai100;forbes_ai50;a16z_top100,ok,,10,10,7,blog;homepage;post;pricing,0,0,0
+Sierra,sierra.ai,,bessemer_ai100;forbes_ai50,ok,,19,19,15,about;blog;homepage;post;press,1,1,7
+ClickHouse,clickhouse.com,,bessemer_ai100,ok,,16,16,11,about;blog;homepage;post;press;pricing,0,0,0
+Perplexity,perplexity.ai,,bessemer_ai100;forbes_ai50;a16z_top100,ok,,1,1,0,homepage,0,0,0
+Modal,modal.com,,bessemer_ai100,ok,,16,16,12,about;blog;homepage;post;pricing,0,0,0
+Thinking Machines Lab,thinkingmachines.ai,,bessemer_ai100;forbes_ai50,ok,,19,19,15,about;blog;homepage;post;press,0,0,0
+Crusoe,crusoe.ai,,bessemer_ai100;forbes_ai50,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+Together AI,together.ai,,bessemer_ai100;forbes_ai50,ok,,19,19,14,about;blog;homepage;post;press;pricing,0,0,0
+Physical Intelligence,pi.website,,bessemer_ai100;forbes_ai50,ok,,7,7,5,blog;homepage;post,0,0,0
+Reflection,reflection.ai,,bessemer_ai100;forbes_ai50,ok,,14,14,10,about;blog;homepage;post;press,0,0,0
+Skild,skild.ai,,bessemer_ai100;forbes_ai50,ok,,13,13,11,blog;homepage;post,1,1,3
+Notion,notion.com,notion.so,bessemer_ai100;forbes_ai50;a16z_top100,ok,,18,18,14,about;blog;homepage;post;pricing,1,0,1
+Lovable,lovable.dev,,bessemer_ai100;forbes_ai50;a16z_top100,ok,,18,18,15,blog;homepage;post;pricing,1,1,12
+Vercel,vercel.com,,bessemer_ai100,ok,,16,16,11,about;blog;homepage;post;press;pricing,0,0,0
+Helsing,helsing.ai,,bessemer_ai100,ok,,15,15,12,blog;homepage;post;press,0,0,0
+Supabase,supabase.com,,bessemer_ai100,ok,,16,16,13,blog;homepage;post;pricing,1,0,1
+Mistral,mistral.ai,,bessemer_ai100;forbes_ai50,ok,,17,17,13,about;blog;homepage;post;pricing,0,0,0
+Prometheus,prometheus.co,,bessemer_ai100,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+Temporal,temporal.io,,bessemer_ai100,ok,,20,20,15,about;blog;homepage;post;press;pricing,1,1,1
+Shield AI,shield.ai,,bessemer_ai100,ok,,11,11,8,about;homepage;post;press,0,0,0
+Lambda,lambda.com,,bessemer_ai100,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Safe Superintelligence,ssi.inc,,bessemer_ai100;forbes_ai50,ok,,1,1,0,homepage,0,0,0
+Fluidstack,fluidstack.io,,bessemer_ai100,ok,,7,7,5,homepage;post;press,0,0,0
+Harvey,harvey.ai,,bessemer_ai100;forbes_ai50,ok,,18,18,14,about;blog;homepage;post;press,0,0,0
+Instinct,instinct.com,,bessemer_ai100,ok,,2,1,0,homepage,0,0,0
+Saronic,saronic.com,,bessemer_ai100,ok,,4,4,2,homepage;post;press,0,0,0
+Nscale,nscale.com,,bessemer_ai100,ok,,15,15,11,about;blog;homepage;post;press,0,0,0
+Zipline,zipline.com,,bessemer_ai100,ok,,13,13,10,about;homepage;post;press,0,0,0
+OpenEvidence,openevidence.com,,bessemer_ai100;forbes_ai50;a16z_top100,ok,,3,3,0,about;homepage;press,0,0,0
+Legora,legora.com,,bessemer_ai100;forbes_ai50;yc,ok,,19,19,15,about;blog;homepage;post;press,1,1,2
+Atoms,atoms.co,,bessemer_ai100,ok,,1,1,0,homepage,0,0,0
+Replit,replit.com,,bessemer_ai100;forbes_ai50;a16z_top100,ok,,20,20,15,about;blog;homepage;post;press;pricing,1,1,5
+Handshake,joinhandshake.com,,bessemer_ai100,ok,,13,13,8,about;blog;homepage;post;press;pricing,0,0,0
+VAST Data,vastdata.com,,bessemer_ai100,ok,,17,17,13,about;blog;homepage;post;press,1,0,1
+Cyera,cyera.com,,bessemer_ai100;forbes_ai50,ok,,16,16,11,about;blog;homepage;post;press;pricing,0,0,0
+TypeSafe AI,typesafe.ai,,bessemer_ai100,ok,,10,10,7,blog;homepage;post;pricing,0,0,0
+Rippling,rippling.com,,bessemer_ai100,ok,,19,19,14,about;blog;homepage;post;press;pricing,0,0,0
+Skydio,skydio.com,,bessemer_ai100,ok,,15,15,11,about;blog;homepage;post;press,0,0,0
+Figure,figure.ai,,bessemer_ai100,ok,,13,13,11,homepage;post;press,0,0,0
+Abnormal AI,abnormal.ai,,bessemer_ai100,ok,,18,18,14,about;blog;homepage;post;press,0,0,0
+Etched,etched.com,,bessemer_ai100,ok,,1,1,0,homepage,1,0,1
+Higgsfield,higgsfield.ai,,bessemer_ai100;a16z_top100,ok,,18,18,14,about;blog;homepage;post;pricing,1,1,28
+Wayve,wayve.ai,,bessemer_ai100,ok,,12,12,10,homepage;post;press,0,0,0
+Abridge,abridge.com,,bessemer_ai100;forbes_ai50,ok,,11,11,7,about;blog;homepage;post;press,0,0,0
+Grafana,grafana.com,,bessemer_ai100,ok,,20,20,15,about;blog;homepage;post;press;pricing,1,1,3
+Decagon,decagon.ai,,bessemer_ai100;forbes_ai50,ok,,12,12,9,about;blog;homepage;post,0,0,0
+Turbopuffer,turbopuffer.com,,bessemer_ai100,ok,,18,18,13,about;blog;homepage;post;press;pricing,0,0,0
+Suno,suno.com,,bessemer_ai100;forbes_ai50;a16z_top100,ok,,17,17,13,about;blog;homepage;post;pricing,0,0,0
+Exa,exa.ai,,bessemer_ai100;yc,ok,,19,19,15,about;blog;homepage;post;pricing,1,1,3
+Cribl,cribl.io,,bessemer_ai100,ok,,12,12,7,about;blog;homepage;post;press;pricing,1,1,6
+Fractile,fractile.ai,,bessemer_ai100,ok,,1,1,0,homepage,0,0,0
+Positron AI,positron.ai,,bessemer_ai100,ok,,3,3,0,about;homepage;press,0,0,0
+Runway AI,runway.com,,bessemer_ai100;forbes_ai50;a16z_top100,ok,,7,7,3,about;homepage;post;press;pricing,0,0,0
+MatX,matx.com,,bessemer_ai100,ok,,1,1,0,homepage,0,0,0
+Wonderful,wonderful.ai,,bessemer_ai100,ok,,7,7,3,about;blog;homepage;post;press,0,0,0
+Factory,factory.com,,bessemer_ai100,ok,,13,13,10,homepage;post;press;pricing,0,0,0
+DensityAI,densityai.com,,bessemer_ai100,ok,,1,1,0,homepage,0,0,0
+Halter,halterhq.com,,bessemer_ai100,ok,,19,19,15,about;blog;homepage;post;press,0,0,0
+Arena,arena.ai,,bessemer_ai100,ok,,1,1,0,homepage,0,0,0
+Parallel,parallel.ai,,bessemer_ai100,ok,,17,17,12,about;blog;homepage;post;press;pricing,0,0,0
+LangChain,langchain.com,,bessemer_ai100,ok,,19,19,15,about;blog;homepage;post;pricing,0,0,0
+Granola,granola.ai,,bessemer_ai100,ok,,15,15,12,blog;homepage;post;pricing,0,0,0
+Black Forest Labs,bfl.ai,,bessemer_ai100;forbes_ai50,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Rogo,rogo.com,,bessemer_ai100;forbes_ai50,ok,,19,19,15,about;blog;homepage;post;press,1,1,1
+Profound,tryprofound.com,,bessemer_ai100,ok,,19,19,15,blog;homepage;post;press;pricing,0,0,0
+Gamma,gamma.app,,bessemer_ai100;forbes_ai50;a16z_top100,ok,,3,3,0,about;homepage;pricing,1,0,1
+Generalist,generalistai.com,,bessemer_ai100,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Periodic Labs,periodic.com,,bessemer_ai100,ok,,6,6,4,homepage;post;press,0,0,0
+Flapping Airplanes,flappingairplanes.com,,bessemer_ai100,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+Chai Discovery,chaidiscovery.com,,bessemer_ai100;forbes_ai50,ok,,12,12,10,homepage;post;press,0,0,0
+DriveNets,drivenets.com,,bessemer_ai100,ok,,19,19,15,about;blog;homepage;post;press,1,0,1
+Upwind,upwind.io,,bessemer_ai100,ok,,19,19,15,about;blog;homepage;post;press,0,0,0
+Mind Robotics,mindrobotics.com,,bessemer_ai100,ok,,2,2,0,homepage;press,0,0,0
+n8n,n8n.io,,bessemer_ai100;a16z_top100,ok,,5,5,2,homepage;post;press;pricing,0,0,0
+EvenUp,evenuplaw.com,,bessemer_ai100,ok,,19,19,15,about;blog;homepage;post;press,1,0,2
+Applied Compute,appliedcompute.com,,bessemer_ai100,ok,,2,2,0,blog;homepage,1,1,1
+Synthesia,synthesia.io,,bessemer_ai100;forbes_ai50;a16z_top100,ok,,5,5,0,about;blog;homepage;press;pricing,0,0,0
+Serval,serval.com,,bessemer_ai100,ok,,12,12,9,blog;homepage;post;pricing,1,1,2
+Render,render.com,,bessemer_ai100,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+Clay,clay.com,,bessemer_ai100;forbes_ai50,ok,,20,20,15,about;blog;homepage;post;press;pricing,1,1,24
+Bedrock Robotics,bedrockrobotics.com,,bessemer_ai100,ok,,4,4,1,about;homepage;post;press,0,0,0
+Simile,simile.com,,bessemer_ai100,ok,,9,9,7,blog;homepage;post,0,0,0
+Cursor,cursor.com,,a16z_top100,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Venice,venice.ai,,a16z_top100,ok,,6,6,1,about;blog;homepage;post;press;pricing,0,0,0
+Beautiful.ai,beautiful.ai,,a16z_top100,ok,,17,17,13,about;blog;homepage;post;pricing,0,0,0
+Descript,descript.com,,a16z_top100,ok,,18,18,13,about;blog;homepage;post;press;pricing,0,0,0
+Evoto AI,evoto.ai,,a16z_top100,ok,,14,14,11,blog;homepage;post;pricing,0,0,0
+FaceApp,faceapp.com,,a16z_top100,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Figma,figma.com,,a16z_top100,ok,,16,16,12,blog;homepage;post;press;pricing,0,0,0
+Fireflies.ai,fireflies.ai,,a16z_top100,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Genspark,genspark.ai,,a16z_top100,ok,,15,14,12,blog;homepage;post,0,0,0
+HeyGen,heygen.com,,forbes_ai50;a16z_top100,ok,,15,15,11,about;blog;homepage;post;pricing,1,1,6
+Hugging Face,huggingface.co,,a16z_top100,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+InVideo,invideo.io,,a16z_top100,ok,,2,2,0,homepage;pricing,0,0,0
+Jasper,jasper.ai,,a16z_top100;yc,ok,,15,15,11,blog;homepage;post;press;pricing,1,1,2
+Jumpspeak,jumpspeak.com,,a16z_top100,ok,,1,1,0,homepage,0,0,0
+JustDone,justdone.com,,a16z_top100,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Kling AI,klingai.com,,a16z_top100,ok,,3,2,0,blog;homepage,0,0,0
+Manus,manus.im,,a16z_top100,ok,,19,19,15,about;blog;homepage;post;pricing,1,1,4
+Meshy.ai,meshy.ai,,a16z_top100,ok,,12,12,8,about;blog;homepage;post;pricing,0,0,0
+Midjourney,midjourney.com,,forbes_ai50;a16z_top100,ok,,1,1,0,homepage,0,0,0
+MiniMax,minimax.io,,a16z_top100,ok,,16,16,11,about;blog;homepage;post;press;pricing,0,0,0
+Moises,moises.ai,,a16z_top100,ok,,9,9,4,about;blog;homepage;post;press;pricing,0,0,0
+Nous Research,nousresearch.com,,a16z_top100,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+NovelAI,novelai.net,,a16z_top100,ok,,12,12,10,blog;homepage;post,0,0,0
+OpenArt,openart.ai,,a16z_top100,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+OpenRouter,openrouter.ai,,a16z_top100,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Otter.ai,otter.ai,,a16z_top100,ok,,19,19,15,blog;homepage;post;press;pricing,1,1,14
+Photoroom,photoroom.com,,a16z_top100;yc,ok,,18,18,13,about;blog;homepage;post;press;pricing,0,0,0
+PLAUD,plaud.ai,,a16z_top100,ok,,13,13,10,about;blog;homepage;post,0,0,0
+QuillBot,quillbot.com,,a16z_top100,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Reface,reface.ai,,a16z_top100,ok,,14,14,10,about;blog;homepage;post;press,0,0,0
+Speechify,speechify.com,,a16z_top100,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+Sudowrite,sudowrite.com,,a16z_top100,ok,,9,9,6,blog;homepage;post;pricing,0,0,0
+Superhuman,superhuman.com,,a16z_top100,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Topaz Labs,topazlabs.com,,a16z_top100,ok,,3,2,0,homepage;pricing,0,0,0
+Topview,topview.ai,,a16z_top100,ok,,11,11,8,blog;homepage;post;pricing,0,0,0
+Zeely,zeely.ai,,a16z_top100,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+Adot,adot.ai,,a16z_top100,ok,,1,1,0,homepage,0,0,0
+Arena,lmarena.ai,,a16z_top100,ok,,1,1,0,homepage,0,0,0
+Base44,base44.com,,a16z_top100,ok,,12,12,8,about;blog;homepage;post;pricing,1,0,2
+ByteDance,bytedance.com,capcut.com;doubao.com,a16z_top100,ok,,3,3,0,about;homepage;press,0,0,0
+Character.ai,character.ai,,a16z_top100,ok,,8,8,5,about;blog;homepage;post,0,0,0
+DeepSeek,deepseek.com,,a16z_top100,ok,,10,10,8,homepage;post;press,0,0,0
+Duck.ai,duck.ai,,a16z_top100,ok,,1,1,0,homepage,0,0,0
+Emochi,emochi.com,,a16z_top100,ok,,1,1,0,homepage,0,0,0
+Freepik,freepik.com,,a16z_top100,ok,,7,7,3,about;homepage;post;press;pricing,0,0,0
+xAI,x.ai,grok.com,a16z_top100,ok,,16,16,13,about;homepage;post;press,0,0,0
+Kimi,kimi.com,,a16z_top100,ok,,1,1,0,homepage,0,0,0
+Picsart,picsart.com,,a16z_top100,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Quark,quark.cn,,a16z_top100,ok,,1,1,0,homepage,0,0,0
+Qwen,qwen.ai,,a16z_top100,ok,,1,1,0,homepage,0,0,0
+Remove.bg,remove.bg,,a16z_top100,ok,,1,1,0,homepage,0,0,0
+SeaArt,seaart.ai,,a16z_top100,ok,,1,1,0,homepage,0,0,0
+TurboScribe,turboscribe.ai,,a16z_top100,ok,,12,12,10,blog;homepage;post,0,0,0
+Z.ai (Zhipu AI),z.ai,chat.z.ai,a16z_top100,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+ZeroGPT,zerogpt.com,,a16z_top100,ok,,2,2,0,homepage;pricing,0,0,0
+LeadGenius,leadgenius.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Olark,olark.com,,yc,ok,,4,4,1,about;homepage;post;pricing,0,0,0
+Plivo,plivo.com,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,1,0,1
+RADAR,goradar.com,,yc,ok,,1,1,0,homepage,0,0,0
+CareMessage,caremessage.org,,yc,ok,,16,16,12,about;blog;homepage;post;press,0,0,0
+MixerBox,mixerbox.com,,yc,ok,,14,14,11,about;blog;homepage;post,0,0,0
+Checkr,checkr.com,,yc,ok,,4,4,0,about;homepage;press;pricing,0,0,0
+Qventus,qventus.com,,yc,ok,,15,15,11,about;blog;homepage;post;press,1,0,1
+Akido Labs,akidolabs.com,,yc,ok,,3,3,1,homepage;post;press,0,0,0
+Zeitview,zeitview.com,,yc,ok,,5,5,1,about;blog;homepage;post;press,0,0,0
+Resolve,resolvebim.com,,yc,ok,,16,16,13,blog;homepage;post;pricing,0,0,0
+Tara AI,tara.ai,,yc,dead,parked: 'parked free',1,1,0,homepage,0,0,0
+Mashgin,mashgin.com,,yc,ok,,10,10,7,blog;homepage;post;press,0,0,0
+SnapMagic,snapmagic.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Microhealth,microhealth.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Deepgram,deepgram.com,,yc,ok,,15,15,10,about;blog;homepage;post;press;pricing,0,0,0
+iSono Health,isonohealth.com,,yc,ok,,2,2,0,homepage;press,0,0,0
+Daily,daily.co,,yc,ok,,16,16,12,blog;homepage;post;press;pricing,0,0,0
+Superside,superside.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,1,0,2
+Podium,podium.com,,yc,ok,,10,10,7,blog;homepage;post;pricing,0,0,0
+Gecko Robotics,geckorobotics.com,,yc,ok,,19,19,15,about;blog;homepage;post;press,0,0,0
+Sendbird,sendbird.com,,yc,ok,,8,8,3,about;blog;homepage;post;press;pricing,0,0,0
+OneChronos,onechronos.com,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+Miso,miso.kr,,yc,ok,,10,10,7,about;blog;homepage;post,0,0,0
+Athelas,athelas.com,,yc,ok,,2,2,1,homepage;post,0,0,0
+Scale AI,scale.com,,yc,ok,,8,8,5,about;blog;homepage;post,0,0,0
+People.ai,people.ai,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+Voiceops,voiceops.com,,yc,ok,,7,7,4,about;blog;homepage;post,0,0,0
+Speak,speak.com,,yc,ok,,16,16,14,blog;homepage;post,0,0,0
+MDalgorithms Inc.,mdalgorithms.com,,yc,ok,,1,1,0,homepage,0,0,0
+RankScience,rankscience.com,,yc,ok,,15,15,12,about;blog;homepage;post,1,0,1
+Ambient.ai,ambient.ai,,yc,ok,,19,19,15,about;blog;homepage;post;press,1,1,3
+"Veryfi, Inc.",veryfi.com,,yc,ok,,12,12,8,about;blog;homepage;post;pricing,0,0,0
+AlemHealth,alemhealth.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+BIOS Health,bios.health,,yc,ok,,15,14,10,about;blog;homepage;post;press,0,0,0
+NanoNets,nanonets.com,,yc,ok,,16,16,13,blog;homepage;post;pricing,0,0,0
+Ridecell,ridecell.com,,yc,ok,,14,14,11,about;blog;homepage;post,0,0,0
+Helix Nanotechnologies,helixnano.com,,yc,ok,,1,1,0,homepage,0,0,0
+Skyways,skyways.com,,yc,ok,,16,16,14,homepage;post;press,1,1,2
+VergeSense,vergesense.com,,yc,ok,,16,16,13,about;blog;homepage;post,0,0,0
+Standard AI,standard.ai,,yc,ok,,15,15,11,about;blog;homepage;post;press,0,0,0
+Darmiyan,darmiyan.com,,yc,ok,,2,2,0,homepage;press,0,0,0
+D-ID,d-id.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+Sourceress,sourceress.com,,yc,dead,"unreachable: HTTP 500: {""status"":""We couldn't retrieve a successful response for this request. Try stronger proxy settings—for example residential=true, render_js=",1,0,0,,0,0,0
+May Mobility,maymobility.com,,yc,ok,,13,13,10,about;homepage;post;press,1,0,1
+AssemblyAI,assemblyai.com,,yc,ok,,20,18,13,about;blog;homepage;post;press;pricing,0,0,0
+10 By 10,10by10.io,,yc,ok,,2,2,0,about;homepage,0,0,0
+Thematic,getthematic.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,1,0,1
+Proven Group,provenskincare.com,,yc,ok,,14,14,10,about;blog;homepage;post;press,0,0,0
+Precious,preciousapp.com,,yc,ok,,1,1,0,homepage,0,0,0
+Spellbrush,spellbrush.com,,yc,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+Assembly,assembly.com,,yc,ok,,17,17,14,blog;homepage;post;pricing,1,0,1
+Fondo,fondo.com,,yc,ok,,16,16,12,about;blog;homepage;post;pricing,0,0,0
+Promise,promise-pay.com,,yc,ok,,13,13,10,about;homepage;post;press,0,0,0
+Nuvocargo,nuvocargo.com,,yc,ok,,5,5,3,about;homepage;post,0,0,0
+Draftbit,draftbit.com,,yc,ok,,16,16,13,blog;homepage;post;pricing,0,0,0
+Cognition IP,cognitionip.com,,yc,ok,,8,8,5,about;blog;homepage;post,0,0,0
+Weekend (fmr. Volley),weekend.com,,yc,ok,,4,4,0,about;blog;homepage;press,0,0,0
+Tilt (f.k.a. Delphia),tilt.io,,yc,ok,,8,8,6,homepage;post;press,0,0,0
+Orangewood Labs,orangewood.co,,yc,ok,,1,1,0,homepage,0,0,0
+Observe.AI,observe.ai,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Helloverify,helloverify.ae,,yc,dead,"unreachable: HTTP 500: {""status"":""We couldn't retrieve a successful response for this request. Try stronger proxy settings—for example residential=true, render_js=",1,0,0,,0,0,0
+Veriff,veriff.com,,yc,ok,,5,5,1,about;homepage;post;press;pricing,0,0,0
+OWNY,owny.com,,yc,ok,,1,1,0,homepage,0,0,0
+Within,within.ai,,yc,ok,,16,16,13,about;blog;homepage;post,0,0,0
+Data Driven Bioscience,datadrivenbioscience.com,,yc,ok,,1,1,0,homepage,0,0,0
+Inscribe,inscribe.ai,,yc,ok,,19,19,15,about;blog;homepage;post;pricing,0,0,0
+JITX,jitx.com,,yc,ok,,10,10,6,about;blog;homepage;post;pricing,0,0,0
+Anima App,animaapp.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Quickchat AI,quickchat.ai,,yc,ok,,10,10,7,blog;homepage;post;pricing,0,0,0
+Alpha Vantage,alphavantage.co,,yc,ok,,1,1,0,homepage,0,0,0
+Prodigal,prodigaltech.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+TENDERD,tenderd.com,,yc,ok,,16,16,12,about;blog;homepage;post;press,0,0,0
+Eden,edenmed.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+BrainHi,brainhi.com,,yc,ok,,3,3,1,about;homepage;post,0,0,0
+Mutiny,mutinyhq.com,,yc,ok,,13,13,10,blog;homepage;post;pricing,1,0,2
+Leena AI,leena.ai,,yc,ok,,17,17,12,about;blog;homepage;post;press;pricing,0,0,0
+SPATE,spate.nyc,,yc,ok,,12,12,9,about;blog;homepage;post,0,0,0
+LemonBox,lemonbox.com,,yc,dead,"unreachable: HTTP 500: {""status"":""We couldn't retrieve a successful response for this request. Try stronger proxy settings—for example residential=true, render_js=",1,0,0,,0,0,0
+Kunduz,kunduz.com,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Overview,overview.ai,,yc,ok,,19,19,15,about;blog;homepage;post;press,0,0,0
+Flockjay,flockjay.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+AllSome Fulfillment,allsome.com,,yc,ok,,2,1,0,homepage,0,0,0
+Centaur,centaur.ai,,yc,ok,,5,5,1,about;blog;homepage;post;press,0,0,0
+BrainKey,brainkey.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+PatternFast (prior: Tailornova/Couturme),patternfast.com,,yc,ok,,11,11,8,about;blog;homepage;post,0,0,0
+Community Phone Company,communityphone.org,,yc,ok,,17,17,12,about;blog;homepage;post;press;pricing,1,0,3
+Demodesk,demodesk.com,,yc,ok,,19,19,15,about;blog;homepage;post;pricing,0,0,0
+AI Insurance,aiinsurance.io,,yc,ok,,4,4,1,about;blog;homepage;post,0,0,0
+Probably Genetic,probablygenetic.com,,yc,ok,,4,4,1,about;blog;homepage;post,0,0,0
+Superorder,superorder.com,,yc,ok,,16,16,12,blog;homepage;post;press;pricing,0,0,0
+Bunkerhill Health,bunkerhillhealth.com,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+Superb AI,superb-ai.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Glide,glideapps.com,,yc,ok,,19,19,15,blog;homepage;post;press;pricing,0,0,0
+Mars Auto,marsauto.com,,yc,ok,,1,1,0,homepage,0,0,0
+"OutRival, Inc.",outrival.com,,yc,ok,,1,1,0,homepage,0,0,0
+Yummy Future,yummy-future.com,,yc,ok,,2,2,0,homepage;press,0,0,0
+Rosebud AI,rosebud.ai,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Vahan,vahan.ai,,yc,ok,,2,2,0,homepage;press,0,0,0
+Finlens,finlens.app,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,1,0,2
+Ramen VR,ramenvr.com,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+Hightouch,hightouch.com,,yc,ok,,10,10,5,about;blog;homepage;post;press;pricing,0,0,0
+Traces,traces.ai,,yc,ok,,3,3,1,homepage;post;press,0,0,0
+Taskade,taskade.com,,yc,ok,,15,15,10,about;blog;homepage;post;press;pricing,0,0,0
+Wonderly,wonderly.com,,yc,ok,,4,4,2,homepage;post;pricing,1,0,1
+Flowglad,flowglad.com,,yc,ok,,4,4,2,blog;homepage;post,0,0,0
+StratumAI,stratum.ai,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+MindsDB,mindsdb.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,1,0,35
+Segmed,segmed.ai,,yc,ok,,19,19,15,about;blog;homepage;post;press,0,0,0
+Taiv,taiv.tv,,yc,ok,,16,16,12,about;blog;homepage;post;pricing,1,0,1
+Perceptive Technologies,perceptive.io,,yc,ok,,2,2,0,about;homepage,0,0,0
+Aden,adenhq.com,,yc,ok,,1,1,0,homepage,0,0,0
+Datasaur,datasaur.ai,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Basedash,basedash.com,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,0,0,0
+Turing Labs Inc.,turingsaas.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Ello,ello.com,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+QueryPie AI,querypie.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+Kinter,kinter.ai,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Modernbanc,modernbanc.com,,yc,dead,unreachable: target returned 404 | tried: basic->404,1,0,0,,0,0,0
+Skypher,skypher.co,,yc,ok,,6,6,2,about;blog;homepage;post;pricing,0,0,0
+Recurrency,recurrency.com,,yc,ok,,1,1,0,homepage,0,0,0
+UrbanKisaan,urbankisaan.com,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+BeGo,bego.ai,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Recall.ai,recall.ai,,yc,ok,,19,19,15,about;blog;homepage;post;pricing,0,0,0
+Airbyte,airbyte.com,,yc,ok,,15,15,10,about;blog;homepage;post;press;pricing,0,0,0
+Algen Biotechnologies,algenbio.com,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+Roboflow,roboflow.com,,yc,ok,,17,17,13,about;blog;homepage;post;pricing,0,0,0
+inFeedo AI,infeedo.ai,,yc,ok,,17,17,13,blog;homepage;post;press;pricing,0,0,0
+Datafold,datafold.com,,yc,ok,,3,3,1,about;homepage;post,0,0,0
+Blue Onion,blueonion.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Hypotenuse AI,hypotenuse.ai,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Kernal Biologics,kernalbio.com,,yc,ok,,10,10,7,about;homepage;post;press,0,0,0
+CoreCare,corecare.ai,,yc,ok,,3,3,0,about;homepage;press,1,0,1
+Atomic,atomicvest.com,,yc,ok,,10,10,7,blog;homepage;post;press,0,0,0
+Nextera Robotics | DIDGE.ai,nexterarobotics.com,,yc,ok,,12,12,10,homepage;post;press,0,0,0
+BIK,bik.ai,,yc,ok,,3,3,0,about;homepage;pricing,1,0,1
+Formal,formal.ai,,yc,ok,,17,17,14,about;blog;homepage;post,0,0,0
+Ready,ready.net,,yc,ok,,14,14,11,blog;homepage;post;pricing,0,0,0
+Taktile,taktile.com,,yc,ok,,18,18,14,about;blog;homepage;post;press,0,0,0
+Glimpse,tryglimpse.com,,yc,ok,,1,1,0,homepage,0,0,0
+Fieldguide,fieldguide.com,,yc,ok,,14,14,11,about;blog;homepage;post,0,0,0
+Heron,herondata.io,,yc,ok,,1,1,0,homepage,0,0,0
+cloud humans,cloudhumans.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Atomic Industries,atomic.industries,,yc,ok,,2,2,0,homepage;press,0,0,0
+authzed,authzed.com,,yc,ok,,18,18,13,about;blog;homepage;post;press;pricing,0,0,0
+Humaans,humaans.io,,yc,ok,,18,18,14,about;blog;homepage;post;pricing,0,0,0
+RocketSDR,rocketsdr.ai,,yc,ok,,15,15,12,about;blog;homepage;post,0,0,0
+arnata,arnata.com,,yc,ok,,1,1,0,homepage,0,0,0
+Pibit.ai,pibit.ai,,yc,ok,,7,7,3,about;blog;homepage;post;press,0,0,0
+Flux Auto,fluxauto.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Encord,encord.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+Sivo,sivo.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Cyble,cyble.com,,yc,ok,,19,19,15,about;blog;homepage;post;press,1,1,1
+Expent Inc,expent.ai,,yc,ok,,7,7,3,about;blog;homepage;post;press,0,0,0
+Version Story Compare,versionstory.com,,yc,ok,,4,4,1,about;blog;homepage;post,0,0,0
+Alinea,alinea-invest.com,,yc,ok,,9,9,7,homepage;post;press,0,0,0
+Vapi,vapi.ai,,yc,ok,,18,18,15,blog;homepage;post;pricing,0,0,0
+Quadrant Health,quadrant.health,,yc,ok,,16,16,14,blog;homepage;post,0,0,0
+Mindee,mindee.com,,yc,ok,,15,15,11,blog;homepage;post;press;pricing,0,0,0
+Popl,popl.co,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,0,0,0
+True3D,true3d.com,,yc,ok,,1,1,0,homepage,0,0,0
+Rinsed,rinsed.com,,yc,ok,,19,19,15,about;blog;homepage;post;press,1,0,5
+LiveFlow,liveflow.com,,yc,ok,,18,18,14,blog;homepage;post;press;pricing,0,0,0
+Datrics,datrics.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Tractian,tractian.com,,yc,ok,,15,15,11,about;homepage;post;press;pricing,0,0,0
+InpharmD,inpharmd.com,,yc,ok,,2,2,0,homepage;press,0,0,0
+Tint,tint.ai,,yc,ok,,19,19,15,about;blog;homepage;post;press,0,0,0
+Reclaim Protocol,reclaimprotocol.org,,yc,ok,,7,7,5,blog;homepage;post,0,0,0
+Biodock,biodock.ai,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Venu AI,venu3d.com,,yc,ok,,1,1,0,homepage,0,0,0
+Compose.ai,compose.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Lamar Health,lamarhealth.com,,yc,ok,,7,7,3,about;blog;homepage;post;pricing,0,0,0
+Rejoy Health,rejoyhealth.com,,yc,ok,,12,12,9,blog;homepage;post;pricing,0,0,0
+Treinta,treinta.co,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+OlaClick,olaclick.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Spline,spline.design,,yc,ok,,16,16,13,blog;homepage;post;pricing,0,0,0
+BusinessOnBot,businessonbot.com,,yc,ok,,5,5,3,blog;homepage;post,0,0,0
+Gigs,gigs.com,,yc,ok,,18,18,15,blog;homepage;post;press,1,1,1
+MarqVision,marqvision.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,1,1,10
+Waydev,waydev.co,,yc,ok,,16,16,11,about;blog;homepage;post;press;pricing,0,0,0
+Openlayer,openlayer.com,,yc,ok,,17,17,13,about;blog;homepage;post;pricing,0,0,0
+Slope,slopepay.com,,yc,ok,,17,17,14,about;blog;homepage;post,0,0,0
+Legion Health,legionhealth.com,,yc,ok,,13,13,10,blog;homepage;post;press,0,0,0
+Superwall,superwall.com,,yc,ok,,18,18,15,blog;homepage;post;pricing,1,0,13
+Mindstate Design Labs,mindstate.design,,yc,ok,,2,2,0,homepage;press,0,0,0
+Serif Health,serifhealth.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+Abstra,abstra.io,,yc,ok,,1,1,0,homepage,0,0,0
+Jestor,jestor.com,,yc,ok,,3,3,1,homepage;post;pricing,0,0,0
+Potion,potion.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Replo,replo.app,,yc,ok,,18,18,15,blog;homepage;post;pricing,1,0,4
+Kalam Labs,kalamlabs.in,,yc,ok,,1,1,0,homepage,0,0,0
+Affogato AI,affogato.ai,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Coulomb AI,coulomb.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Confido,confidotech.com,,yc,ok,,6,6,2,about;blog;homepage;post;pricing,0,0,0
+Swipe,getswipe.in,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Neodocs,neodocs.in,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+MobileBoost,mobileboost.io,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Bite Ninja,biteninja.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Anakin,anakin.io,,yc,ok,,16,16,12,about;blog;homepage;post;pricing,0,0,0
+SnapCalorie,snapcalorie.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Dailybot,dailybot.com,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Tavus,tavus.io,,yc,ok,,18,18,15,blog;homepage;post;pricing,1,0,1
+Konta.com,konta.com,,yc,ok,,10,10,8,blog;homepage;post,0,0,0
+Verihubs,verihubs.com,,yc,ok,,10,10,6,about;blog;homepage;post;pricing,0,0,0
+Kaya,usekaya.com,,yc,ok,,17,17,15,blog;homepage;post,0,0,0
+SalaryBox,salarybox.in,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Redbean,redbean.ai,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Tiriel AI,tiriel.ai,,yc,ok,,8,8,4,about;blog;homepage;post;pricing,0,0,0
+Scispot,scispot.io,,yc,dead,"unreachable: HTTP 500: {""status"":""We couldn't retrieve a successful response for this request. Try stronger proxy settings—for example residential=true, render_js=",1,0,0,,0,0,0
+Coinrule,coinrule.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Malloc Inc,mallocprivacy.com,,yc,ok,,1,1,0,homepage,0,0,0
+ShipBlu,shipblu.com,,yc,ok,,3,3,1,blog;homepage;post,0,0,0
+GetDot,getdot.ai,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,0,0,0
+OneSchema,oneschema.co,,yc,ok,,18,18,15,blog;homepage;post;pricing,0,0,0
+Zensors,zensors.com,,yc,dead,"unreachable: HTTP 500: {""status"":""We couldn't retrieve a successful response for this request. Try stronger proxy settings—for example residential=true, render_js=",1,0,0,,0,0,0
+aSim,asim.sh,,yc,ok,,1,1,0,homepage,0,0,0
+Spark Studio,sparkstudio.co,,yc,ok,,13,13,9,about;blog;homepage;post;press,0,0,0
+Writesonic,writesonic.com,,yc,ok,,13,13,10,about;blog;homepage;post,1,0,1
+Mach9,mach9.ai,,yc,ok,,19,19,15,about;blog;homepage;post;press,0,0,0
+Tenyks,tenyks.ai,,yc,ok,,15,15,10,about;blog;homepage;post;press;pricing,0,0,0
+Adni,adni.co,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Telmai,telm.ai,,yc,ok,,15,15,12,about;blog;homepage;post,0,0,0
+Hudson Labs (formerly Bedrock AI),hudson-labs.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Vibe Kanban,vibekanban.com,,yc,ok,,3,3,0,blog;homepage;pricing,0,0,0
+ContraForce,contraforce.com,,yc,ok,,17,17,12,about;blog;homepage;post;press;pricing,0,0,0
+Output Labs,outputlabs.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Adravision,adra.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Medium Biosciences,medium.bio,,yc,ok,,1,1,0,homepage,0,0,0
+Sully,sully.ai,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Attack Capital,attack.capital,,yc,ok,,2,2,0,about;homepage,0,0,0
+SilkChart,silkchart.com,,yc,ok,,8,8,5,blog;homepage;post;pricing,0,0,0
+Agave,useagave.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,1,0,4
+Strac,strac.io,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,0,0,0
+Capuchin,capuchin.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Sieve,sievedata.com,,yc,ok,,4,4,1,about;blog;homepage;post,0,0,0
+PolicyFly,policyfly.com,,yc,ok,,11,11,8,about;homepage;post;press,0,0,0
+Trellus,trellus.ai,,yc,ok,,4,4,0,about;blog;homepage;pricing,0,0,0
+Clickpad,clickpad.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+VantedgeAI,vantedgeai.com,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Cozmo AI,hellocozmo.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Stably AI (Orca),onorca.dev,,yc,ok,,1,1,0,homepage,0,0,0
+Sei AI,seiright.com,,yc,ok,,15,15,12,about;blog;homepage;post,0,0,0
+Axross Pte Ltd,axross.co,,yc,ok,,1,1,0,homepage,0,0,0
+Spinach AI,spinach.ai,,yc,ok,,13,13,10,blog;homepage;post;pricing,1,0,1
+Gym Class,gymclass.com,,yc,ok,,1,1,0,homepage,0,0,0
+InferEdge,inferedge.com,,yc,ok,,12,12,8,about;blog;homepage;post;pricing,0,0,0
+Industrial Next,industrialnext.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Rownd,rownd.ai,,yc,ok,,13,13,10,blog;homepage;post;press,0,0,0
+Kaso,kaso.ai,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+Bobidi,upswell.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Embedded Labs,getironleap.io,,yc,ok,,1,1,0,homepage,0,0,0
+Fieldproxy,fieldproxy.ai,,yc,ok,,16,16,13,blog;homepage;post;pricing,0,0,0
+Unlayer,unlayer.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+haddock,haddock.app,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Fintelite,fintelite.ai,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Beam,beam.cloud,,yc,ok,,17,17,13,about;blog;homepage;post;pricing,0,0,0
+Armilla AI,armilla.ai,,yc,ok,,4,4,1,about;blog;homepage;post,0,0,0
+Dart,dartai.com,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+National Finance Olympiad,nationalfinanceolympiad.com,,yc,ok,,7,7,4,about;blog;homepage;post,0,0,0
+Reforged Labs,reforgedlabs.com,,yc,ok,,1,1,0,homepage,0,0,0
+Flagright,flagright.com,,yc,ok,,7,7,4,about;blog;homepage;post,0,0,0
+Sphere,getsphere.com,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,0,0,0
+PermitFlow,permitflow.com,,yc,ok,,4,4,0,about;blog;homepage;press,0,0,0
+Velt,velt.dev,,yc,ok,,16,16,13,blog;homepage;post;pricing,0,0,0
+Cogram,cogram.com,,yc,ok,,4,4,1,about;homepage;post;pricing,0,0,0
+Cotera,cotera.co,,yc,ok,,5,5,1,about;homepage;post;press;pricing,0,0,0
+Curacel,curacel.co,,yc,ok,,4,4,1,about;blog;homepage;post,0,0,0
+Strong Compute,strongcompute.com,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Dukesell,dukesell.com,,yc,ok,,7,7,5,blog;homepage;post,0,0,0
+Sprites,sprites.ai,,yc,ok,,18,18,15,blog;homepage;post;pricing,1,0,24
+SmartHelio,smarthelio.com,,yc,ok,,15,15,11,about;homepage;post;press;pricing,0,0,0
+Trackingplan,trackingplan.com,,yc,ok,,17,17,13,about;blog;homepage;post;pricing,0,0,0
+goodfin,goodfin.com,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Cinder,cinder.ai,,yc,ok,,4,4,2,about;homepage;post,0,0,0
+BotCity,botcity.dev,,yc,ok,,11,11,8,blog;homepage;post;press,0,0,0
+Vimmerse,vimmerse.net,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Broccoli AI,broccoli.com,,yc,ok,,11,11,9,blog;homepage;post,1,1,4
+Bemlo,bemlo.com,,yc,ok,,7,7,3,about;blog;homepage;post;press,0,0,0
+Talentropy.ai,talentropy.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Theneo,theneo.io,,yc,ok,,14,14,11,blog;homepage;post;pricing,0,0,0
+IoTFlows Inc,iotflows.com,,yc,ok,,17,17,13,about;blog;homepage;post;pricing,0,0,0
+Spade,spade.com,,yc,ok,,5,5,3,about;homepage;post,0,0,0
+Status,statusai.com,,yc,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+Shaped,shaped.ai,,yc,ok,,17,17,15,blog;homepage;post,0,0,0
+RTHM,rthm.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Humand,humand.co,,yc,ok,,16,16,13,about;blog;homepage;post,0,0,0
+Workflow86,workflow86.com,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,0,0,0
+Heptabase,heptabase.com,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Query Vary,queryvary.com,,yc,dead,"unreachable: HTTP 500: {""status"":""We couldn't retrieve a successful response for this request. Try stronger proxy settings—for example residential=true, render_js=",1,0,0,,0,0,0
+Impossible Metals,impossiblemetals.com,,yc,ok,,3,3,1,homepage;post;press,0,0,0
+GovDash,govdash.com,,yc,ok,,11,11,6,about;blog;homepage;post;press;pricing,0,0,0
+KorrAI,korrai.com,,yc,ok,,16,16,13,about;blog;homepage;post,0,0,0
+Reality Defender,realitydefender.com,,yc,ok,,3,3,1,homepage;post;press,0,0,0
+WhiteLab Genomics,whitelabgx.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Layerup,uselayerup.com,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Paces,paces.com,,yc,ok,,13,13,9,about;blog;homepage;post;press,0,0,0
+Julius,julius.ai,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Ciro,ciro.io,,yc,ok,,1,1,0,homepage,0,0,0
+SigmaMind AI,sigmamind.ai,,yc,ok,,16,16,12,about;blog;homepage;post;pricing,0,0,0
+Two Dots,twodots.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Pasito,pasito.ai,,yc,ok,,4,4,1,blog;homepage;post;press,0,0,0
+Cerrion,cerrion.com,,yc,ok,,5,5,3,about;homepage;post,0,0,0
+CODEXA,codexa.com.br,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Trebu,trebu.ai,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Fetii,fetii.com,,yc,ok,,1,1,0,homepage,0,0,0
+Craze,craze.ai,,yc,ok,,13,13,10,blog;homepage;post;pricing,1,0,1
+NuMind,numind.ai,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Overwatch,overwatchdata.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Blee,blee.com,,yc,ok,,11,11,8,about;homepage;post;press,1,1,1
+Activepieces,activepieces.com,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Juicebox,juicebox.ai,,yc,ok,,16,16,13,blog;homepage;post;pricing,0,0,0
+Flair Labs,flairlabs.ai,,yc,ok,,10,10,7,about;blog;homepage;post,0,0,0
+Typewise,typewise.app,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+NewsCatcher,newscatcherapi.com,,yc,ok,,4,4,0,about;blog;homepage;pricing,0,0,0
+Provision,provision.com,,yc,ok,,17,17,12,about;blog;homepage;post;press;pricing,0,0,0
+Thera,getthera.com,,yc,ok,,14,14,11,blog;homepage;post;pricing,0,0,0
+Peoplebox.ai,peoplebox.ai,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,0,0,0
+Coris,coris.ai,,yc,ok,,4,4,1,about;blog;homepage;post,0,0,0
+Hedgehog,hedgehogfoods.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+OpenScale,openscale.so,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+AviaryAI,helloaviary.ai,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+FlyCode,flycode.com,,yc,ok,,18,18,15,blog;homepage;post;pricing,1,1,9
+Maya Labs,mayalabs.io,,yc,ok,,2,1,0,homepage,0,0,0
+Rima AI (formerly Garage),getrima.ai,,yc,ok,,7,7,5,blog;homepage;post,0,0,0
+Quinn,quinnbio.com,,yc,ok,,1,1,0,homepage,0,0,0
+Aurelian,aurelian.com,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+Metriport,metriport.com,,yc,ok,,19,19,15,about;blog;homepage;post;press,0,0,0
+Fini,usefini.com,,yc,ok,,12,12,8,about;blog;homepage;post;pricing,1,0,1
+Feather,featherhq.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,1,0,1
+Ad Army,ad.army,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Sanifu,sanifu.ai,,yc,ok,,1,1,0,homepage,0,0,0
+HOMLI,thehomli.com,,yc,ok,,12,12,9,about;blog;homepage;post,0,0,0
+Avina,avina.io,,yc,ok,,18,18,15,blog;homepage;post;pricing,0,0,0
+Invofox,invofox.com,,yc,ok,,12,12,9,blog;homepage;post;pricing,0,0,0
+Lumier,lumier.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Oneleet,oneleet.com,,yc,ok,,17,17,13,blog;homepage;post;press;pricing,0,0,0
+Wondercraft,wondercraft.ai,,yc,ok,,11,11,8,blog;homepage;post;pricing,0,0,0
+Clearline,useclearline.com,,yc,ok,,19,19,15,about;blog;homepage;post;pricing,0,0,0
+Pump.co,pump.co,,yc,ok,,18,18,15,blog;homepage;post;pricing,1,0,1
+Knowtex,knowtex.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Cambio,cambio.ai,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+Axle,axle.insure,,yc,ok,,18,18,15,about;blog;homepage;post,0,0,0
+Landeed,landeed.com,,yc,ok,,14,14,10,about;blog;homepage;post;press,0,0,0
+Chima,withchima.com,,yc,ok,,4,4,0,about;blog;homepage;press,0,0,0
+Intuned,intunedhq.com,,yc,ok,,3,3,0,blog;homepage;pricing,0,0,0
+Polymath Robotics,polymathrobotics.com,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Sameday,gosameday.com,,yc,ok,,4,4,1,about;homepage;post;pricing,0,0,0
+Rubbrband,rubbrband.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Middleware,middleware.io,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,0,0,0
+Reflex,reflex.dev,,yc,ok,,17,17,13,about;blog;homepage;post;press,0,0,0
+Trigger.dev,trigger.dev,,yc,ok,,18,18,15,blog;homepage;post;pricing,0,0,0
+Credal.ai,credal.ai,,yc,ok,,3,3,0,blog;homepage;pricing,0,0,0
+Rollstack,rollstack.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,1,0,1
+Novelcare,novelcare.com,,yc,ok,,6,5,2,about;blog;homepage;post,0,0,0
+Concourse,concourse.ai,,yc,ok,,3,3,0,about;homepage;pricing,0,0,0
+Latent,latenthealth.com,,yc,ok,,17,17,13,about;blog;homepage;post;press,1,0,1
+Palomma,palomma.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Ohm,ohm.ai,,yc,ok,,5,5,3,blog;homepage;post,0,0,0
+Glass Health,glass.health,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Salient,trysalient.com,,yc,ok,,1,1,0,homepage,0,0,0
+Omnistrate,omnistrate.com,,yc,ok,,17,17,12,about;blog;homepage;post;press;pricing,1,0,1
+Narrative,trynarrative.com,,yc,ok,,1,1,0,homepage,0,0,0
+Scanbase,scanbase.com,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Cosine,cosine.sh,,yc,ok,,12,12,7,about;blog;homepage;post;press;pricing,0,0,0
+Gooseworks,gooseworks.ai,,yc,ok,,3,3,1,about;homepage;post,0,0,0
+Extend,extend.ai,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Floworks,floworks.ai,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+ShortLoop,shortloop.dev,,yc,ok,,16,16,14,blog;homepage;post,0,0,0
+Truewind,trytruewind.com,,yc,ok,,17,17,15,blog;homepage;post,0,0,0
+1stCollab,1stcollab.com,,yc,ok,,7,7,4,blog;homepage;post;pricing,0,0,0
+222,222.place,,yc,ok,,1,1,0,homepage,0,0,0
+Variance,variance.com,,yc,ok,,9,9,6,blog;homepage;post;press,0,0,0
+Boundary,boundaryml.com,,yc,ok,,9,9,6,blog;homepage;post;pricing,0,0,0
+Hadrius,hadrius.com,,yc,ok,,6,6,3,about;blog;homepage;post,0,0,0
+Sherloq,sherloqdata.io,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+CombineHealth,combinehealth.ai,,yc,ok,,17,17,15,blog;homepage;post,1,0,1
+SuperKalam,superkalam.com,,yc,ok,,3,3,0,about;homepage;pricing,0,0,0
+Pylon,usepylon.com,,yc,ok,,7,7,3,about;blog;homepage;post;pricing,0,0,0
+Clad,withclad.com,,yc,ok,,9,9,6,about;blog;homepage;post,0,0,0
+Rivet,rivet.dev,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Conduit,helloconduit.com,,yc,ok,,3,3,1,about;homepage;post,0,0,0
+Metal,metal.ai,,yc,ok,,15,15,12,about;blog;homepage;post,0,0,0
+Type,type.ai,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Warp,warp.co,,yc,ok,,17,17,13,about;blog;homepage;post;pricing,0,0,0
+LiteLLM,litellm.ai,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+Yuma AI,yuma.ai,,yc,ok,,16,16,12,about;blog;homepage;post;pricing,1,0,1
+kapa.ai,kapa.ai,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Clearest Health,clearesthealth.com,,yc,ok,,3,3,0,about;homepage;pricing,0,0,0
+Elyos AI,elyos.ai,,yc,ok,,14,14,12,blog;homepage;post,0,0,0
+Accend,withaccend.com,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Diligent,godiligent.ai,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+Pointhound,pointhound.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Readily,readily.ai,,yc,ok,,5,5,1,about;blog;homepage;post;press,0,0,0
+Casca,cascading.ai,,yc,ok,,5,5,2,about;homepage;post;press,0,0,0
+Cedana,cedana.ai,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Mandel AI,mandel.ai,,yc,ok,,15,15,13,blog;homepage;post,0,0,0
+Prosper,getprosper.ai,,yc,ok,,11,11,7,about;blog;homepage;post;press,0,0,0
+Subsets,subsets.com,,yc,ok,,18,17,15,blog;homepage;post,1,0,6
+Spine AI,getspine.ai,,yc,ok,,3,3,0,blog;homepage;pricing,0,0,0
+SID,sid.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Alguna,alguna.com,,yc,ok,,14,14,11,blog;homepage;post;pricing,1,0,2
+Campfire,campfire.ai,,yc,ok,,14,14,12,blog;homepage;post,1,0,7
+Venta AI,getventa.ai,,yc,ok,,15,15,10,about;blog;homepage;post;press;pricing,0,0,0
+Punchcard,punchcard.com,,yc,ok,,5,5,2,about;blog;homepage;post,0,0,0
+Bronco AI,bronco.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Corgea,corgea.com,,yc,ok,,18,18,13,about;blog;homepage;post;press;pricing,0,0,0
+Outset,outset.ai,,yc,ok,,15,15,12,blog;homepage;post;pricing,0,0,0
+Shasta Health,shasta.health,,yc,ok,,2,2,0,about;homepage,0,0,0
+FleetWorks,fleetworks.ai,,yc,ok,,9,9,6,about;blog;homepage;post,0,0,0
+Skyvern,skyvern.com,,yc,ok,,14,14,11,blog;homepage;post;pricing,0,0,0
+Decoda Health,decodahealth.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Numen,numen.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+VetRec,vetrec.io,,yc,ok,,16,15,10,about;blog;homepage;post;press;pricing,0,0,0
+Surface Labs,withsurface.com,,yc,ok,,17,17,13,about;blog;homepage;post;pricing,0,0,0
+MediSearch,medisearch.io,,yc,ok,,2,2,0,about;homepage,0,0,0
+Bretton AI,bretton.com,,yc,ok,,18,18,15,blog;homepage;post;press,0,0,0
+AgentCollect,agentcollect.com,,yc,ok,,19,19,15,about;blog;homepage;post;pricing,1,1,2
+Bolto,bolto.com,,yc,ok,,18,18,14,about;blog;homepage;post;pricing,1,0,1
+Flint,flintk12.com,,yc,ok,,18,18,14,blog;homepage;post;press;pricing,0,0,0
+Sola,sola-solutions.com,,yc,ok,,6,6,2,about;blog;homepage;post;press,0,0,0
+VectorShift,vectorshift.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Andromeda Surgical,andromedasurgical.com,,yc,ok,,1,1,0,homepage,0,0,0
+Silimate,silimate.com,,yc,ok,,6,6,4,blog;homepage;post,0,0,0
+Inventive AI,inventive.ai,,yc,ok,,7,6,2,about;blog;homepage;post;pricing,0,0,0
+Langdock,langdock.com,,yc,ok,,8,8,3,about;blog;homepage;post;press;pricing,1,0,4
+Cedalio,cedalio.com,,yc,ok,,14,14,10,blog;homepage;post;press;pricing,0,0,0
+Fiber AI,fiber.ai,,yc,ok,,2,2,0,about;homepage,1,1,2
+Tiptap,tiptap.dev,,yc,ok,,11,11,8,blog;homepage;post;pricing,0,0,0
+Strada,getstrada.com,,yc,ok,,18,18,15,about;blog;homepage;post,0,0,0
+Cair Health,cairhealth.com,,yc,ok,,10,10,6,about;blog;homepage;post;pricing,0,0,0
+dili,dili.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Giga,giga.ai,,yc,ok,,17,17,15,blog;homepage;post,0,0,0
+AiSDR,aisdr.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,1,0,1
+Simbie AI,simbie.ai,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Twine,usetwine.com,,yc,ok,,1,1,0,homepage,0,0,0
+Nowadays,nowadays.ai,,yc,ok,,4,4,0,blog;homepage;press;pricing,0,0,0
+Constructable,constructable.ai,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+truemetrics,truemetrics.io,,yc,ok,,1,1,0,homepage,0,0,0
+Cognitio Labs,cognitioiq.com,,yc,ok,,1,1,0,homepage,0,0,0
+Tempo,tempo.new,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Gumloop,gumloop.com,,yc,ok,,12,12,8,about;blog;homepage;post;pricing,1,0,1
+Event Horizon Labs,ehl.markets,,yc,ok,,1,1,0,homepage,0,0,0
+Upsolve AI,upsolve.ai,,yc,ok,,3,3,0,blog;homepage;pricing,1,0,1
+Navier AI,navier.ai,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+ego,egoai.com,,yc,ok,,1,1,0,homepage,0,0,0
+Greptile,greptile.com,,yc,ok,,17,17,14,blog;homepage;post;pricing,1,0,1
+Ubicloud,ubicloud.com,,yc,ok,,7,7,3,about;blog;homepage;post;pricing,0,0,0
+Sonia,soniahealth.com,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Poka Labs,pokalabs.com,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Andon Labs,andonlabs.com,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Reducto,reducto.ai,,yc,ok,,19,19,15,about;blog;homepage;post;pricing,1,0,1
+Momentic,momentic.ai,,yc,ok,,19,19,15,about;blog;homepage;post;pricing,0,0,0
+Tuesday Labs,tuesdaylabs.com,,yc,ok,,1,1,0,homepage,0,0,0
+Alex,alex.com,,yc,ok,,18,18,15,blog;homepage;post;press,0,0,0
+Garage,shopgarage.com,,yc,ok,,14,14,10,about;blog;homepage;post;press,0,0,0
+Pivot Robotics,pivotrobotics.com,,yc,ok,,4,4,1,about;blog;homepage;post,0,0,0
+Basalt,basalt.space,,yc,ok,,5,5,2,about;homepage;post;press,0,0,0
+PointOne,pointone.com,,yc,ok,,19,19,15,about;blog;homepage;post;press,0,0,0
+Arini,arini.ai,,yc,ok,,14,14,11,about;blog;homepage;post,0,0,0
+Artisan,artisan.co,,yc,ok,,8,8,3,about;blog;homepage;post;press;pricing,0,0,0
+Greenboard,greenboard.com,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Trellis AI,runtrellis.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Topo,topo.io,,yc,ok,,19,19,15,about;blog;homepage;post;pricing,1,1,2
+Meticulate,meticulate.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Zaymo,zaymo.com,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Respan,respan.ai,,yc,ok,,16,16,12,about;blog;homepage;post;pricing,0,0,0
+Monumint,monumint.com,,yc,ok,,4,4,2,blog;homepage;post,0,0,0
+Guide Labs,guidelabs.ai,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+LemonSlice,lemonslice.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Clarion,clarionhealth.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Tamarind Bio,tamarind.bio,,yc,ok,,14,14,11,blog;homepage;post;pricing,0,0,0
+Vibrant Labs,vibrantlabs.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Parallel,beparallel.com,,yc,ok,,7,7,5,homepage;post;press,0,0,0
+Feldy,feldy.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Centralize,usecentralize.com,,yc,ok,,9,9,6,blog;homepage;post;pricing,0,0,0
+Salvy,salvy.com.br,,yc,ok,,1,1,0,homepage,0,0,0
+Pazi,pazi.ai,,yc,ok,,9,9,6,blog;homepage;post;pricing,0,0,0
+Carma,joincarma.com,,yc,ok,,1,1,0,homepage,0,0,0
+Toma,toma.so,,yc,ok,,13,13,11,blog;homepage;post,0,0,0
+Whip,whip.run,,yc,ok,,4,4,2,blog;homepage;post,0,0,0
+Hazel,hazelai.com,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+Andy AI,with-andy.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+OffDeal,offdeal.io,,yc,ok,,10,10,7,about;blog;homepage;post,0,0,0
+Manifold Freight,manifoldfreight.com,,yc,ok,,1,1,0,homepage,0,0,0
+ProSights,prosights.co,,yc,ok,,1,1,0,homepage,0,0,0
+Centauri AI,centauri-ai.tech,,yc,ok,,1,1,0,homepage,0,0,0
+Raindrop,raindrop.ai,,yc,ok,,16,16,14,blog;homepage;post,0,0,0
+Yondu,yondu.ai,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+Diana,getdiana.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+JustAI,getjust.ai,,yc,ok,,18,18,15,about;blog;homepage;post,1,0,4
+BetterBasket,betterbasket.com,,yc,ok,,3,3,1,blog;homepage;post,0,0,0
+Model ML,modelml.com,,yc,ok,,6,6,3,about;blog;homepage;post,0,0,0
+Brainbase Labs,brainbaselabs.com,,yc,ok,,10,10,6,about;blog;homepage;post;pricing,0,0,0
+Alai,getalai.com,,yc,ok,,16,16,13,blog;homepage;post;pricing,1,0,2
+Openmart,openmart.com,,yc,ok,,7,7,3,about;blog;homepage;post;press,0,0,0
+Zep AI,getzep.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Shepherd,shepherd.study,,yc,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+Spark,sparkhq.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Rove,rove.com,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Retell AI,retellai.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,1,1,40
+Ocular AI,useocular.com,,yc,ok,,3,3,1,blog;homepage;post,0,0,0
+Deepnight,deepnight.com,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+Aqua Voice,aquavoice.com,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Veles,getveles.com,,yc,dead,"unreachable: HTTP 500: {""status"":""We couldn't retrieve a successful response for this request. Try stronger proxy settings—for example residential=true, render_js=",1,0,0,,0,0,0
+CommodityAI,commodityai.io,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Marblism,marblism.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,1,0,1
+Spur,spurtest.com,,yc,ok,,8,8,6,blog;homepage;post,0,0,0
+Piramidal,piramidal.ai,,yc,ok,,3,3,1,blog;homepage;post,0,0,0
+Reform,reformhq.com,,yc,ok,,9,9,5,about;blog;homepage;post;pricing,0,0,0
+VoxOps AI,voxopsai.com,,yc,dead,unreachable: target returned 404 | tried: basic->404,1,0,0,,0,0,0
+Integuru,integuru.com,,yc,ok,,15,15,13,blog;homepage;post,0,0,0
+Forge,forgehq.com,,yc,ok,,1,1,0,homepage,0,0,0
+Mathos,info.mathos.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Yarn,yarn.so,,yc,ok,,3,3,0,blog;homepage;pricing,0,0,0
+InspectMind AI,inspectmind.ai,,yc,ok,,1,1,0,homepage,0,0,0
+GetCrux,getcrux.ai,,yc,ok,,9,9,6,blog;homepage;post;pricing,1,0,1
+Million,million.dev,,yc,ok,,1,1,0,homepage,0,0,0
+RetailReady,retailreadyai.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Forge Rewards,joinforge.app,,yc,ok,,1,1,0,homepage,0,0,0
+Coval,coval.dev,,yc,ok,,19,19,15,about;blog;homepage;post;pricing,0,0,0
+Ångström AI,angstrom-ai.com,,yc,ok,,1,1,0,homepage,0,0,0
+Domu Technology Inc.,domu.ai,,yc,ok,,17,17,15,blog;homepage;post,0,0,0
+Superunit,superunit.com,,yc,ok,,14,14,11,blog;homepage;post;pricing,0,0,0
+Variant,variant.com,,yc,ok,,1,1,0,homepage,0,0,0
+Understood Care,understoodcare.com,,yc,ok,,3,3,0,about;homepage;pricing,0,0,0
+Cheers,cheers.tech,,yc,ok,,3,3,0,about;homepage;pricing,0,0,0
+Mem0,mem0.ai,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Saphira AI,saphira.ai,,yc,ok,,8,8,6,blog;homepage;post,0,0,0
+Educato,educato.com,,yc,ok,,14,14,10,about;blog;homepage;post;press,0,0,0
+ProhostAI,prohost.ai,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Entangl,entangl.com,,yc,ok,,1,1,0,homepage,0,0,0
+Codes Health,codeshealth.com,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+Unsloth AI,unsloth.ai,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+Corgi,corgi.com,,yc,ok,,19,19,15,about;blog;homepage;post;press,0,0,0
+Party,party.build,,yc,ok,,5,5,3,blog;homepage;post,0,0,0
+Sauna,sauna.ai,,yc,ok,,9,9,6,blog;homepage;post;pricing,0,0,0
+FirstWork,firstwork.com,,yc,ok,,4,4,0,about;blog;homepage;press,1,0,2
+Unbound,getunbound.ai,,yc,ok,,16,16,11,about;blog;homepage;post;press;pricing,0,0,0
+Silurian,silurian.ai,,yc,ok,,7,7,4,about;blog;homepage;post,0,0,0
+Willow,willowvoice.com,,yc,ok,,11,11,8,blog;homepage;post;pricing,0,0,0
+Scape,scape.app,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+"DeepSim, Inc.",deepsim.io,,yc,ok,,1,1,0,homepage,0,0,0
+Elevate,useelevate.dev,,yc,ok,,1,1,0,homepage,1,0,1
+Dodo,dodo.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Parahelp,parahelp.com,,yc,ok,,7,7,4,blog;homepage;post;pricing,0,0,0
+Kenley,kenley.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Gauge,withgauge.com,,yc,ok,,18,18,15,blog;homepage;post;pricing,0,0,0
+Dench.com,dench.com,,yc,ok,,15,15,12,blog;homepage;post;pricing,1,0,3
+Stormy,stormy.ai,,yc,ok,,3,3,1,blog;homepage;post,0,0,0
+Plume,plumefinder.com,,yc,ok,,1,1,0,homepage,0,0,0
+LedgerUp,ledgerup.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Lighthouz AI,lighthouz.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Mito Health,mitohealth.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+TaxGPT,taxgpt.com,,yc,ok,,16,16,12,about;blog;homepage;post;pricing,0,0,0
+Fazeshift,fazeshift.com,,yc,ok,,18,18,13,about;blog;homepage;post;press;pricing,1,0,4
+Anthrogen,anthrogen.com,,yc,ok,,1,1,0,homepage,0,0,0
+CreativeMode,creativemode.net,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Clearly AI,clearly-ai.com,,yc,ok,,19,19,15,about;blog;homepage;post;press,1,1,1
+Zoa Research,zoaresearch.com,,yc,ok,,2,1,0,homepage,0,0,0
+Anara,anara.com,,yc,ok,,12,12,9,blog;homepage;post;pricing,0,0,0
+Planbase,joinplanbase.com,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Drillbit,drillbit.com,,yc,ok,,1,1,0,homepage,0,0,0
+Distro,distro.app,,yc,ok,,16,16,13,about;blog;homepage;post,0,0,0
+Piggy Robotics,piggyrobotics.com,,yc,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+Zeit AI,zeit-ai.com,,yc,ok,,4,4,0,about;blog;homepage;press,1,1,1
+Thunder Compute,thundercompute.com,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Westgate,westgatesupply.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Brighterway,brighterway.ai,,yc,ok,,1,1,0,homepage,0,0,0
+The Forecasting Company,theforecastingcompany.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Laminar,laminar.sh,,yc,ok,,12,12,9,blog;homepage;post;pricing,0,0,0
+Simple AI,usesimple.ai,,yc,ok,,17,17,15,blog;homepage;post,1,0,3
+YouShift,youshift.com,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Cartage,cartage.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+HeroUI,heroui.com,,yc,ok,,6,6,3,about;blog;homepage;post,0,0,0
+Dataleap,dataleap.ai,,yc,ok,,5,5,3,about;homepage;post,0,0,0
+Starcloud,starcloud.com,,yc,ok,,5,5,3,blog;homepage;post,0,0,0
+ZeroPath,zeropath.com,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+autarc,autarc.energy,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Assembly HOA,assemblyhoa.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Draft The Record,drafttherecord.com,,yc,ok,,3,3,0,about;homepage;pricing,0,0,0
+Voker,voker.ai,,yc,ok,,8,8,6,blog;homepage;post,0,0,0
+Serve AI,serveaiglobal.com,,yc,ok,,1,1,0,homepage,0,0,0
+Blaze,blaze.money,,yc,ok,,4,4,0,about;blog;homepage;pricing,0,0,0
+Elayne,elayne.com,,yc,ok,,3,3,0,about;homepage;pricing,0,0,0
+Oway,oway.io,,yc,ok,,2,2,0,about;homepage,1,0,1
+Usul,usul.com,,yc,ok,,11,11,9,homepage;post;press,0,0,0
+SureBright,surebright.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+No Logo,nologo.com,,yc,dead,unreachable: target returned 404 | tried: basic->404,1,0,0,,0,0,0
+Pharos,pharos.health,,yc,ok,,5,5,3,homepage;post;press,0,0,0
+Vera Health,vera-health.ai,,yc,ok,,14,14,11,about;blog;homepage;post,0,0,0
+Henry,henry.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Capitol AI,capitol.ai,,yc,ok,,15,15,12,about;blog;homepage;post,0,0,0
+Overlap,overlap.ai,,yc,ok,,18,18,15,blog;homepage;post;pricing,0,0,0
+Arva AI,arva.ai,,yc,ok,,14,14,10,about;blog;homepage;post;press,1,0,1
+Freestyle,freestyle.sh,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Merlin AI,merlinai.co,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Syntra,syntra.com,,yc,ok,,14,14,12,blog;homepage;post,1,0,1
+Delineate,delineate.pro,,yc,ok,,1,1,0,homepage,0,0,0
+Symphony,getsymphony.co,,yc,ok,,1,1,0,homepage,0,0,0
+Raycaster,eval.raycaster.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Revyl,revyl.com,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,0,0,0
+Archil,archil.com,,yc,ok,,4,4,0,about;blog;homepage;pricing,0,0,0
+CTGT,ctgt.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Luthor,luthor.ai,,yc,ok,,11,11,8,about;blog;homepage;post,0,0,0
+Lingo.dev,lingo.dev,,yc,ok,,9,9,6,blog;homepage;post;pricing,0,0,0
+Freebuff,freebuff.com,,yc,ok,,13,13,11,blog;homepage;post,0,0,0
+HYBRD,hybrd.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Abundant,abundant.ai,,yc,ok,,10,10,8,blog;homepage;post,0,0,0
+Capy,capy.ai,,yc,ok,,16,16,12,about;blog;homepage;post;pricing,0,0,0
+Innate,innate.bot,,yc,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+Metreecs,metreecs.com,,yc,ok,,13,13,10,about;blog;homepage;post,1,0,3
+Laminar,laminar.com,,yc,ok,,8,8,5,about;blog;homepage;post,0,0,0
+Careforce,careforce.ai,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Enhanced Radar,enhancedradar.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Vetnio,vetnio.com,,yc,ok,,18,18,15,blog;homepage;post;press,0,0,0
+Leaping AI,leapingai.com,,yc,ok,,9,9,6,blog;homepage;post;pricing,1,0,1
+Alice.tech,alice.tech,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,1,0,1
+Scout,scoutforschools.com,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+Promptless,promptless.ai,,yc,ok,,14,14,11,blog;homepage;post;pricing,0,0,0
+Closure,closure-intel.com,,yc,ok,,1,1,0,homepage,0,0,0
+Conntour,conntour.com,,yc,ok,,9,9,6,about;blog;homepage;post,0,0,0
+superglue,superglue.ai,,yc,ok,,14,14,10,blog;homepage;post;press;pricing,0,0,0
+Contrario,contrario.ai,,yc,ok,,16,16,14,blog;homepage;post,1,1,6
+Toothy AI,toothy.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Weave,weaveos.com,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,0,0,0
+SalesPatriot,salespatriot.com,,yc,ok,,7,7,3,about;blog;homepage;post;press,0,0,0
+Rally,getrally.com,,yc,ok,,15,15,12,blog;homepage;post;pricing,0,0,0
+Cardamon,cardamon.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Oki,okihome.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Cifrato,cifrato.ai,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Osmosis,osmosis.ai,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+HUD,hud.ai,,yc,ok,,8,8,6,blog;homepage;post,0,0,0
+Asteroid,asteroid.ai,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Pickle,pickle.com,,yc,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+Liquid Compute,liquidcompute.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Mundo AI,mundoai.world,,yc,ok,,1,1,0,homepage,0,0,0
+Trata,trytrata.com,,yc,ok,,1,1,0,homepage,0,0,0
+Confident AI,confident-ai.com,,yc,ok,,15,15,12,blog;homepage;post;pricing,0,0,0
+Nitrode,nitrode.com,,yc,ok,,1,1,0,homepage,0,0,0
+Calltree,calltree.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Harper,harperinsure.com,,yc,ok,,1,1,0,homepage,0,0,0
+Sherpa Labs,sherpalabs.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Artificial Societies,societies.ai,,yc,ok,,2,2,1,homepage;post,0,0,0
+AfterQuery,afterquery.com,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Mastra,mastra.ai,,yc,ok,,18,18,14,about;blog;homepage;post;pricing,0,0,0
+Proception Inc,proception.ai,,yc,ok,,2,2,0,homepage;press,0,0,0
+Spott,spott.io,,yc,ok,,15,15,10,about;blog;homepage;post;press;pricing,0,0,0
+Ergo,joinergo.com,,yc,ok,,11,11,9,blog;homepage;post,0,0,0
+Browser Use,browser-use.com,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Ambral,ambral.com,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Mentra,mentra.glass,,yc,ok,,5,5,2,about;homepage;post;press,0,0,0
+Synthio Labs,synthiolabs.com,,yc,ok,,4,4,0,about;blog;homepage;press,0,0,0
+Almond,almond.bot,,yc,ok,,1,1,0,homepage,0,0,0
+HelixDB,helix-db.com,,yc,ok,,7,7,3,about;blog;homepage;post;pricing,0,0,0
+Zeon Systems,zeonsystems.ai,,yc,ok,,5,5,3,blog;homepage;post,0,0,0
+Kaelio,kaelio.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Sim,sim.ai,,yc,ok,,8,8,4,about;blog;homepage;post;pricing,0,0,0
+Mbodi AI,mbodi.ai,,yc,ok,,4,4,2,homepage;post;press,0,0,0
+Bluejay,getbluejay.ai,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Parsewise,parsewise.ai,,yc,ok,,20,19,14,about;blog;homepage;post;press;pricing,0,0,0
+Tinfoil,tinfoil.sh,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Sixtyfour,sixtyfour.ai,,yc,ok,,17,17,15,blog;homepage;post,0,0,0
+Clidey,clidey.com,,yc,ok,,3,3,0,about;homepage;pricing,0,0,0
+Nomi,nomi.so,,yc,ok,,17,17,14,blog;homepage;post;pricing,0,0,0
+Crimson,crimson.law,,yc,ok,,11,11,8,about;homepage;post;press,0,0,0
+Lucis,lucis.life,,yc,ok,,9,9,6,about;blog;homepage;post,0,0,0
+throxy,throxy.com,,yc,ok,,18,18,15,about;blog;homepage;post,1,1,8
+Theta,thetasoftware.com,,yc,ok,,4,4,2,blog;homepage;post,0,0,0
+QualGent,qualgent.ai,,yc,ok,,13,13,10,about;blog;homepage;post,0,0,0
+Besimple AI,besimple.ai,,yc,ok,,7,7,5,blog;homepage;post,0,0,0
+Vesence,vesence.com,,yc,ok,,17,17,14,about;blog;homepage;post,0,0,0
+Cactus Compute,cactuscompute.com,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+MorphoAI,morpho.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Naïve,usenaive.ai,,yc,ok,,15,15,12,blog;homepage;post;pricing,0,0,0
+Mesmer,mesmer.co,,yc,ok,,2,2,0,about;homepage,0,0,0
+Lapel,lapel.com,,yc,ok,,1,1,0,homepage,0,0,0
+MindFort,mindfort.ai,,yc,ok,,16,16,12,about;blog;homepage;post;pricing,0,0,0
+Adentris,adentris.com,,yc,ok,,20,20,15,about;blog;homepage;post;press;pricing,0,0,0
+Pelica,pelica.com,,yc,ok,,15,15,12,about;blog;homepage;post,0,0,0
+Lumari,lumari.ai,,yc,ok,,15,15,12,about;blog;homepage;post,0,0,0
+Linewise,linewise.io,,yc,ok,,1,1,0,homepage,0,0,0
+Cactus,oncactus.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Wavedash,wavedash.com,,yc,ok,,1,1,0,homepage,0,0,0
+Godela,godela.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Autonomous Technologies Group,becomeautonomous.com,,yc,ok,,1,1,0,homepage,0,0,0
+Dedalus Labs,dedaluslabs.ai,,yc,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+truthsystems,truthsystems.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Astor,astor.app,,yc,ok,,13,13,9,blog;homepage;post;press;pricing,0,0,0
+Lanesurf,lanesurf.com,,yc,ok,,1,1,0,homepage,0,0,0
+Liva AI,theliva.ai,,yc,ok,,7,7,5,blog;homepage;post,0,0,0
+Lark,getlark.ai,,yc,ok,,5,5,3,blog;homepage;post,0,0,0
+Wafer,wafer.ai,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Tesora,tesora.ai,,yc,ok,,4,4,1,about;blog;homepage;post,0,0,0
+Embedder,embedder.com,,yc,ok,,13,13,10,homepage;post;press;pricing,0,0,0
+Channel3,trychannel3.com,,yc,ok,,14,14,11,about;blog;homepage;post,0,0,0
+GhostEye,ghosteye.ai,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Manufact,manufact.com,,yc,ok,,10,10,7,blog;homepage;post;pricing,0,0,0
+Finto,gofinto.com,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+ProcIndex,procindex.com,,yc,ok,,18,18,15,about;blog;homepage;post,1,0,3
+Autosana,autosana.ai,,yc,ok,,16,16,13,blog;homepage;post;pricing,0,0,0
+Humoniq,humoniq.ai,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Altur,altur.io,,yc,ok,,3,3,1,blog;homepage;post,0,0,0
+Notte,notte.cc,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Certus AI,certus-ai.com,,yc,ok,,17,17,15,blog;homepage;post,1,0,3
+Reacher,reacherapp.com,,yc,ok,,18,18,15,blog;homepage;post;pricing,1,0,2
+KERNEL,kernel.sh,,yc,ok,,15,15,12,blog;homepage;post;pricing,0,0,0
+Fleetline,fleetline.ai,,yc,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+Interfere,interfere.com,,yc,ok,,7,7,3,about;blog;homepage;post;pricing,0,0,0
+NOSO LABS,noso.so,,yc,ok,,1,1,0,homepage,0,0,0
+Veritus,veritus.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Luminal,luminal.com,,yc,ok,,3,3,0,blog;homepage;pricing,0,0,0
+Blue,heyblue.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+F2,f2.ai,,yc,ok,,16,16,13,blog;homepage;post;press,0,0,0
+Brickanta,brickanta.com,,yc,ok,,11,11,7,about;blog;homepage;post;pricing,0,0,0
+AirCaps AI,aircaps.ai,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+Uplane,uplane.com,,yc,ok,,7,7,4,about;blog;homepage;post,0,0,0
+Structured AI,getstructured.ai,,yc,ok,,14,14,11,about;blog;homepage;post,0,0,0
+MOVEdot,movedot.ai,,yc,ok,,14,14,12,blog;homepage;post,0,0,0
+Zavo,zavo.ai,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Bolna AI,bolna.ai,,yc,ok,,19,19,15,blog;homepage;post;press;pricing,0,0,0
+Hyperspell,hyperspell.com,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Caddy,caddy.app,,yc,ok,,2,2,0,about;homepage,0,0,0
+Sorce,sorce.jobs,,yc,ok,,9,9,6,about;blog;homepage;post,0,0,0
+Trelium,trelium.com,,yc,ok,,13,13,8,about;blog;homepage;post;press;pricing,0,0,0
+Flick,flick.art,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Semble,sembleai.com,,yc,ok,,12,11,8,blog;homepage;post;pricing,0,0,0
+SellRaze,sellraze.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+Unsiloed AI,unsiloed.ai,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Allus AI,allus.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Sciloop,sciloop.dev,,yc,ok,,3,3,1,blog;homepage;post,0,0,0
+Redapto,redapto.com,,yc,ok,,1,1,0,homepage,0,0,0
+FinalDose,finaldose.ai,,yc,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+ComplyDo,complydo.io,,yc,ok,,2,2,0,about;homepage,0,0,0
+Lexi,getlexi.io,,yc,ok,,14,14,10,about;blog;homepage;post;press,0,0,0
+Leadbay,leadbay.ai,,yc,ok,,12,12,10,blog;homepage;post,0,0,0
+Patent Watch,patentwatch.ai,,yc,ok,,3,3,1,homepage;post;press,0,0,0
+Aside,aside.com,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,1,1,1
+MadeThis,madethis.com,,yc,ok,,4,4,0,about;blog;homepage;pricing,0,0,0
+DiligenceSquared,diligencesquared.com,,yc,ok,,9,9,7,blog;homepage;post,0,0,0
+Antigen,antigen.sh,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Clicks Health,clickshealth.com,,yc,ok,,7,7,4,about;homepage;post;press,0,0,0
+Moss,moss.dev,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Specific Labs,withspecific.com,,yc,ok,,3,3,0,about;blog;homepage,0,0,0
+Ndea,ndea.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Origin,origin.bio,,yc,ok,,2,2,0,blog;homepage,0,0,0
+Imperfect,imperfect.co,,yc,ok,,3,3,1,blog;homepage;post,0,0,0
+Didit,didit.me,,yc,ok,,14,14,10,about;blog;homepage;post;pricing,0,0,0
+RunAnywhere,runanywhere.ai,,yc,ok,,13,13,10,about;blog;homepage;post,1,0,2
+10x Science,10xscience.com,,yc,ok,,1,1,0,homepage,0,0,0
+Piris Labs,pirislabs.io,,yc,ok,,3,3,1,homepage;post;press,0,0,0
+RamAIn,ramain.ai,,yc,ok,,4,4,3,homepage;post,0,0,0
+Instinct,instinct.xyz,,yc,ok,,1,1,0,homepage,0,0,0
+Overshoot,overshoot.ai,,yc,ok,,11,11,9,blog;homepage;post,0,0,0
+Seeing Systems,seeing-systems.com,,yc,ok,,1,1,0,homepage,0,0,0
+Revion,revion.inc,,yc,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+9 Mothers,9mothers.com,,yc,ok,,1,1,0,homepage,0,0,0
+Foreman,foreman.co,,yc,ok,,18,18,15,blog;homepage;post;pricing,0,0,0
+FluxCap,fluxcap.com,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+Hub Labs,hub.xyz,,yc,ok,,1,1,0,homepage,0,0,0
+Limrun,lim.run,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Deep Interactions,deepinteractions.ai,,yc,ok,,1,1,0,homepage,0,0,0
+BayMachines,baymachines.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Kimpton,kimpton.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Lab0,lab0.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Tolmo,tolmo.com,,yc,ok,,12,12,9,about;blog;homepage;post,0,0,0
+rekursiv.ai,rekursiv.ai,,yc,ok,,10,10,8,blog;homepage;post,0,0,0
+Torus,usetorus.com,,yc,ok,,5,5,3,blog;homepage;post,0,0,0
+Pango,pango.ai,,yc,ok,,3,3,0,about;homepage;pricing,0,0,0
+Donkey,donkey.trade,,yc,ok,,2,2,0,about;homepage,0,0,0
+Zomma,zommalabs.com,,yc,ok,,13,13,11,blog;homepage;post,0,0,0
+Bernard,bernardhq.com,,yc,ok,,1,1,0,homepage,0,0,0
+LemonLime,lemonlime.com,,yc,ok,,3,3,0,about;homepage;pricing,0,0,0
+Alloovium,alloovium.com,,yc,ok,,7,7,5,blog;homepage;post,0,0,0
+Mochi,mochi.tv,,yc,ok,,1,1,0,homepage,0,0,0
+DeepReach Inc.,deepreach.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Audun,audun.co,,yc,ok,,2,2,0,about;homepage,0,0,0
+Context.dev,context.dev,,yc,ok,,18,18,15,blog;homepage;post;pricing,0,0,0
+Zaplar,zaplar.com,,yc,ok,,8,8,4,about;blog;homepage;post;press,0,0,0
+Callbook AI,callbook.ai,,yc,ok,,6,6,4,blog;homepage;post,0,0,0
+Pluto,talentpluto.com,,yc,ok,,1,1,0,homepage,0,0,0
+Ooak Data,ooakdata.com,,yc,ok,,3,3,1,homepage;post;press,1,0,4
+Omanta,omanta.com,,yc,ok,,1,1,0,homepage,0,0,0
+Isengard Industries Inc,isengardindustries.com,,yc,ok,,1,1,0,homepage,0,0,0
+Liquid Energy,liquidenergy.world,,yc,ok,,1,1,0,homepage,0,0,0
+Luca IQ,lucaiq.com,,yc,ok,,8,8,4,about;blog;homepage;post;press,0,0,0
+Pacific,pacificmachines.com,,yc,ok,,1,1,0,homepage,0,0,0
+Care GP,caregp.com.au,,yc,ok,,2,2,0,homepage;pricing,0,0,0
+HyperProbe,hyperprobe.co,,yc,ok,,14,14,11,blog;homepage;post;pricing,0,0,0
+"Autoresearch, Inc.",autoresearch.inc,,yc,dead,"unreachable:  too little visible text | tried: basic->200, {""render_js"": ""true""}->200, {""bypass"": ""generic_level_1""}->200",1,0,0,,0,0,0
+Grep AI,grep.ai,,yc,ok,,15,15,11,about;blog;homepage;post;pricing,0,0,0
+Runtime,runtime.si,,yc,ok,,1,1,0,homepage,0,0,0
+Adalat AI,adalat.ai,,yc,ok,,9,9,6,about;blog;homepage;post,0,0,0
+Helios Intelligence,myhelios.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Invertix,invertix.ai,,yc,ok,,1,1,0,homepage,0,0,0
+Repovive,research.repovive.com,,yc,ok,,1,1,0,homepage,0,0,0
+Telamont,telamont.com,,yc,ok,,4,4,1,about;homepage;post;press,0,0,0
+Ailit,ailitrail.com,,yc,ok,,2,2,0,about;homepage,0,0,0
+Native,native.no,,yc,ok,,19,19,15,about;blog;homepage;post;pricing,0,0,0
+Index Law,indexlaw.com,,yc,ok,,5,5,3,blog;homepage;post,0,0,0
+Verdun,verdun.ai,,yc,ok,,2,2,0,about;homepage,0,0,0
+Rezora IO,rezora.io,,yc,ok,,13,13,10,blog;homepage;post;pricing,0,0,0
+Aikido Technologies,aikidotechnologies.com,,yc,ok,,3,3,0,about;homepage;press,0,0,0
+GatherHQ,gatherhq.com,,yc,ok,,18,18,15,about;blog;homepage;post,0,0,0
+Krea,krea.ai,,forbes_ai50,ok,,18,17,13,blog;homepage;post;press;pricing,0,0,0
+Surge AI,surgehq.ai,,forbes_ai50,ok,,13,12,10,blog;homepage;post,1,0,1
+World Labs,worldlabs.ai,,forbes_ai50,ok,,14,14,11,about;blog;homepage;post,0,0,0

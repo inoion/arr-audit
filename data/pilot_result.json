@@ -1,0 +1,39 @@
+{
+  "companies": 50,
+  "dead": 2,
+  "pages_attempted": 436,
+  "pages_ok": 434,
+  "posts_ok": 296,
+  "pages_per_company": 8.72,
+  "ok_pages_per_live_company": 9.04,
+  "basic_attempts": 436,
+  "basic_fail_rate": 0.0298,
+  "basic_fail_rate_excl_404": 0.0298,
+  "basic_outcomes": {
+    "ok": 423,
+    "thin": 12,
+    "error": 1
+  },
+  "paid_attempts": 17,
+  "paid_share_of_pages": 0.039,
+  "pages_by_option": {
+    "basic": 423,
+    "render_js": 9,
+    "bypass": 4
+  },
+  "skipped_cap": 0,
+  "credits_estimate": 585,
+  "claims": 12,
+  "claims_by_subject": {
+    "self": 8,
+    "third_party": 3,
+    "unclear": 1
+  },
+  "companies_with_claim": 6,
+  "companies_with_self_claim": 3,
+  "crashed": false,
+  "runtime_s": 614,
+  "throttle_events": [],
+  "pass": true,
+  "fail_reasons": []
+}

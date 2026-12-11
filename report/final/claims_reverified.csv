@@ -1,0 +1,29 @@
+company,claim_found_exactly,figure_ok,metric_ok,date_ok,date_in_claim,notes
+AiSDR,yes,yes,yes,yes,no,
+Applied Compute,yes,yes,yes,yes,no,
+Aside,yes,yes,yes,yes,no,
+Clay,yes,yes,yes,yes,yes,date in the same claim: January 2026; August 2025
+Cognition,yes,yes,yes,yes,no,"changed: date_in_claim yes -> no. 'September 2024; June 2025' belongs to a different claim (Devin ARR $1M -> $73M, funding-growth post), not to the $1.4B run-rate claim; the $1.4B sentence says only 'September' with no year"
+Cribl,yes,yes,yes,yes,no,
+ElevenLabs,yes,yes,yes,yes,yes,date in the same claim: ended 2025; of 2026
+EliseAI,yes,yes,yes,yes,yes,"date in the same claim: June 10, 2026"
+Exa,yes,yes,yes,yes,no,
+Gamma,yes,yes,yes,yes,no,"raw HTML: <svg data-icon=""dollar-sign""> icon beside '100M' in the 'Annual recurring revenue' card; no text '$'"
+Glean,yes,yes,yes,yes,yes,"date in the same claim: May 28, 2026"
+Grafana,yes,yes,yes,yes,yes,"date in the same claim: August 26, 2026"
+HeyGen,yes,yes,yes,yes,yes,"date in the same claim: June 25, 2026"
+Higgsfield,yes,yes,yes,yes,yes,"date in the same claim: November 2026 | 'October 23, 2026' in the paragraph is the $1B date; the claim counts via 'early November 2026'"
+Langdock,yes,yes,yes,yes,no,
+Legora,yes,yes,yes,yes,no,
+Lovable,yes,yes,yes,yes,no,
+Manus,yes,yes,yes,yes,no,
+MarqVision,yes,yes,yes,yes,no,"page states '$22 million (about KRW 30 billion)': USD is the company's own figure, KRW its own approximation; labelled USD $22M (company-stated), not converted by us; MarqVision's other posts give KRW only (KRW 30 billion, KRW 13 billion)"
+Ooak Data,yes,yes,yes,yes,no,
+Otter.ai,yes,yes,yes,yes,yes,"date in the same claim: December 22, 2025; March 2025; March 25, 2025"
+Replit,yes,yes,yes,yes,yes,"date in the same claim: Sept. 10, 2025"
+Retell AI,yes,yes,yes,yes,yes,"date in the same claim: November 2026 | the dated sentence ('As of November 2026 ... $100M annualized revenue run rate', homepage) is merged into the same $100M run-rate figure as the quoted sentence"
+Sierra,yes,yes,yes,yes,no,
+Skild,yes,yes,yes,yes,no,
+Temporal,yes,yes,yes,yes,no,
+Zeit AI,yes,yes,yes,yes,no,"EUR figure (€1M), counted as a figure, not converted"
+throxy,yes,yes,yes,yes,no,
